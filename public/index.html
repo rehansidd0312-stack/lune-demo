@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lune salon, Doha · DEMO website with an AI receptionist</title>
+  <meta name="description" content="A demo salon website by NOVARYX. Lune is a made-up salon; the front desk is a real AI receptionist that answers in English and Arabic and books into a demo calendar.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F5F1EC">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%235B2A55'/%3E%3Ccircle cx='17' cy='10' r='9' fill='%23F5F1EC'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="sr" href="#chat">Skip to the front desk chat</a>
+
+  <div class="band" data-i18n="band">DEMO · Lune is a made-up salon. The front desk is a real AI receptionist by NOVARYX. Prices and names are samples.</div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Lune, home">
+        <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true" class="moon-svg">
+          <defs><clipPath id="mc1"><circle cx="12" cy="12" r="10"/></clipPath></defs>
+          <circle cx="12" cy="12" r="10" fill="var(--accent)"/>
+          <circle class="moon-shadow" cx="12" cy="12" r="10.4" fill="var(--bg)" clip-path="url(#mc1)"/>
+        </svg>
+        <span class="brand-name">Lune</span><span class="brand-ar" lang="ar">لون</span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#night" data-i18n="nav1">One night</a>
+        <a href="#prices" data-i18n="nav2">Prices</a>
+        <a href="#questions" data-i18n="nav3">Questions</a>
+        <a href="#visit" data-i18n="nav4">Visit</a>
+      </nav>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Day or night look" data-i18n-label="modeLabel">
+          <button type="button" data-mode="auto" aria-pressed="true" data-i18n="live">Live</button>
+          <button type="button" data-mode="day" aria-pressed="false" data-i18n="day">Day</button>
+          <button type="button" data-mode="night" aria-pressed="false" data-i18n="night">Night</button>
+        </div>
+        <button type="button" class="lang-btn" id="lang" lang="ar">عربي</button>
+        <a class="btn btn-primary" href="#chat" data-ask data-i18n="book">Book a visit</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <svg class="silk" viewBox="0 0 1600 700" preserveAspectRatio="none" aria-hidden="true">
+        <path opacity=".22" d="M-40 420 C 300 300, 560 560, 860 420 S 1400 260, 1660 380"><animate attributeName="d" dur="16s" repeatCount="indefinite" values="M-40 420 C 300 300, 560 560, 860 420 S 1400 260, 1660 380;M-40 380 C 320 520, 600 300, 900 440 S 1380 520, 1660 340;M-40 420 C 300 300, 560 560, 860 420 S 1400 260, 1660 380"/></path>
+        <path opacity=".14" d="M-40 470 C 280 380, 600 600, 880 470 S 1420 320, 1660 440"><animate attributeName="d" dur="20s" repeatCount="indefinite" values="M-40 470 C 280 380, 600 600, 880 470 S 1420 320, 1660 440;M-40 440 C 340 560, 580 360, 920 500 S 1360 560, 1660 400;M-40 470 C 280 380, 600 600, 880 470 S 1420 320, 1660 440"/></path>
+        <path opacity=".09" d="M-40 520 C 260 460, 640 640, 900 520 S 1440 380, 1660 500"><animate attributeName="d" dur="24s" repeatCount="indefinite" values="M-40 520 C 260 460, 640 640, 900 520 S 1440 380, 1660 500;M-40 500 C 360 600, 560 420, 940 560 S 1340 600, 1660 460;M-40 520 C 260 460, 640 640, 900 520 S 1440 380, 1660 500"/></path>
+      </svg>
+
+      <div class="wrap">
+        <div class="hero-top">
+          <div class="hero-copy">
+            <p class="now"><span class="dot breathe" aria-hidden="true"></span>
+              <span><span data-i18n="itsNow">It's</span> <strong class="clock">--:--</strong> <span data-i18n="inDoha">in Doha.</span> <span class="status"></span></span></p>
+            <h1 id="headline">
+              <span class="w"><span style="animation-delay:.05s" data-i18n="h1a">Still</span></span>
+              <span class="w"><span style="animation-delay:.15s" data-i18n="h1b">open</span></span>
+              <span class="w"><span style="animation-delay:.25s" data-i18n="h1c">at 2</span></span>
+              <span class="w"><span style="animation-delay:.35s" class="serif-word" data-i18n="h1d">am.</span></span>
+            </h1>
+            <p class="lede" data-i18n="lede">Our front desk answers prices, finds a free time and books you in, in English or Arabic, at any hour.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#chat" data-ask data-i18n="askNow">Ask the front desk</a>
+              <a class="btn btn-soft" href="#prices" data-i18n="seePrices">See prices</a>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="blob"><img src="photos/lune-interior.jpg" alt="The Lune salon at night: plum velvet chairs and warm lights (AI-generated demo image)" width="1800" height="1013" fetchpriority="high"></div>
+            <div class="orbit" aria-hidden="true"><span></span></div>
+            <div class="chip-float"><span class="dot"></span><span data-i18n="chip">Booked at 1:47 am · brow lamination</span></div>
+          </div>
+        </div>
+
+        <div class="stage">
+          <section class="chat" id="chat" aria-label="Front desk chat">
+            <div class="chat-head">
+              <div class="avatar" aria-hidden="true">L<span class="dot"></span></div>
+              <div class="chat-title"><strong data-i18n="deskName">Lune front desk</strong><small data-i18n="deskSub">AI receptionist · replies in seconds</small></div>
+              <span class="chat-tag" data-i18n="demoTag">DEMO</span>
+            </div>
+            <div class="log" id="log" role="log" aria-live="polite"></div>
+            <div class="suggest" id="suggest"></div>
+            <form class="composer" id="composer" autocomplete="off">
+              <label class="sr" for="msg" data-i18n="msgLabel">Message the front desk</label>
+              <input id="msg" name="msg" maxlength="500" data-i18n-ph="placeholder" placeholder="Ask about prices, times or bookings…">
+              <button class="send" type="submit" aria-label="Send" data-i18n-label="send">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </form>
+            <div class="credit"><span class="dot"></span><span data-i18n="credit">Receptionist by NOVARYX</span></div>
+          </section>
+
+          <div class="beam" id="beam" aria-hidden="true">
+            <svg width="90" height="40" viewBox="0 0 90 40"><line x1="6" y1="20" x2="84" y2="20"/><circle cx="6" cy="20" r="5"/><circle cx="84" cy="20" r="5"/></svg>
+          </div>
+
+          <div class="owner">
+            <div class="phone" aria-label="The salon owner's phone" data-i18n-label="ownerPhone">
+              <div class="phone-screen">
+                <div class="phone-clock clock">--:--</div>
+                <div class="phone-sub" data-i18n="ownerSub">Owner's phone · alerts from the desk</div>
+                <div class="notes" id="notes"></div>
+              </div>
+            </div>
+            <p class="owner-cap" data-i18n="ownerCap">Every booking and every "can I talk to a person" lands here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <figure class="ph big reveal" style="margin:0"><img src="photos/lune-reception.jpg" alt="Lune reception desk with a moon lamp (AI-generated demo image)" loading="lazy"></figure>
+      <figure class="ph tall reveal" style="margin:0"><img src="photos/lune-nails.jpg" alt="Nail station with plum polish (AI-generated demo image)" loading="lazy"></figure>
+      <figure class="ph tall reveal" style="margin:0"><img src="photos/lune-hair.jpg" alt="Hair station with a round mirror (AI-generated demo image)" loading="lazy"></figure>
+      <figure class="ph tall reveal" style="margin:0"><img src="photos/lune-lash-room.jpg" alt="Quiet lash room with soft light (AI-generated demo image)" loading="lazy"></figure>
+    </div>
+
+    <div class="river" aria-hidden="true">
+      <svg id="river" viewBox="0 0 1440 300" xmlns="http://www.w3.org/2000/svg">
+        <defs><path id="pa" d=""/><path id="pb" d=""/></defs>
+        <path class="guide" id="ga" d=""/><path class="guide" id="gb" d=""/>
+        <text class="la"><textPath href="#pa" id="ta"></textPath></text>
+        <text class="lb"><textPath href="#pb" id="tb"></textPath></text>
+      </svg>
+    </div>
+
+    <div class="wave-wrap" aria-hidden="true">
+      <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="#15121A" d="M0 60 C 240 10, 480 110, 720 60 S 1200 10, 1440 60 V120 H0 Z"><animate attributeName="d" dur="10s" repeatCount="indefinite" values="M0 60 C 240 10, 480 110, 720 60 S 1200 10, 1440 60 V120 H0 Z;M0 50 C 260 100, 500 20, 740 70 S 1180 100, 1440 40 V120 H0 Z;M0 60 C 240 10, 480 110, 720 60 S 1200 10, 1440 60 V120 H0 Z"/></path></svg>
+    </div>
+
+    <section class="night" id="night" aria-labelledby="night-h">
+      <div class="night-pin">
+        <div class="night-sticky">
+          <div class="stars" id="stars" aria-hidden="true"></div>
+          <div class="wrap night-head">
+            <div>
+              <h2 id="night-h" data-i18n="nightH">One night at Lune.</h2>
+              <p data-i18n="nightP">The salon closes at 10. The questions don't. Scroll through one night at a front desk that never sleeps. (Sample night.)</p>
+            </div>
+            <div class="sky-clock" aria-hidden="true"><b id="sky-time">10:02 pm</b><span data-i18n="skyCap">Doha, a sample night</span></div>
+          </div>
+          <div class="sky" aria-hidden="true">
+            <svg class="arc" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 80 Q50 -40 100 80"/></svg>
+            <div class="sky-moon" id="sky-moon">
+              <svg viewBox="0 0 24 24"><defs><clipPath id="mc3"><circle cx="12" cy="12" r="10"/></clipPath></defs>
+                <circle cx="12" cy="12" r="10" fill="#C99BC1"/>
+                <circle class="moon-shadow" cx="12" cy="12" r="10.4" fill="#15121A" clip-path="url(#mc3)"/>
+              </svg>
+            </div>
+          </div>
+          <div class="night-track" id="timeline"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-wrap" aria-hidden="true">
+      <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" style="background:#15121A"><path fill="var(--bg)" d="M0 60 C 240 10, 480 110, 720 60 S 1200 10, 1440 60 V120 H0 Z"><animate attributeName="d" dur="12s" repeatCount="indefinite" values="M0 60 C 240 10, 480 110, 720 60 S 1200 10, 1440 60 V120 H0 Z;M0 70 C 260 20, 520 100, 760 50 S 1160 100, 1440 70 V120 H0 Z;M0 60 C 240 10, 480 110, 720 60 S 1200 10, 1440 60 V120 H0 Z"/></path></svg>
+    </div>
+
+    <section id="prices" class="wrap section" aria-labelledby="prices-h">
+      <div class="prices">
+        <div class="prices-intro reveal">
+          <h2 id="prices-h" data-i18n="pricesH">The price card.</h2>
+          <p data-i18n="pricesP">Tap a treatment to see the next free times. Prices in QAR. Sample prices for the demo.</p>
+        </div>
+        <div class="card reveal" id="card">
+          <div class="card-head"><strong>Lune</strong><span data-i18n="cardSub">West Bay, Doha · QAR</span></div>
+          <div id="menu"></div>
+        </div>
+        <div class="slip-col" id="slip-col" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="wrap reviews" aria-labelledby="reviews-h">
+      <h2 id="reviews-h" class="reveal" data-i18n="reviewsH">What clients say.</h2>
+      <div class="review-grid">
+        <div class="review-slot reveal" data-i18n="reviewSlot">Real Google reviews go here when a salon goes live. We never write fake ones.</div>
+        <div class="review-slot reveal" data-i18n="reviewSlot">Real Google reviews go here when a salon goes live. We never write fake ones.</div>
+        <div class="review-slot reveal" data-i18n="reviewSlot">Real Google reviews go here when a salon goes live. We never write fake ones.</div>
+      </div>
+    </section>
+
+    <div class="faq-band" id="questions">
+      <section class="wrap section faq" aria-labelledby="faq-h">
+        <h2 id="faq-h" class="reveal" data-i18n="faqH">Questions, answered.</h2>
+        <div class="faq-list" id="faq"></div>
+      </section>
+    </div>
+
+    <section id="visit" class="wrap section visit" aria-labelledby="visit-h">
+      <div class="visit-copy reveal">
+        <h2 id="visit-h" data-i18n="visitH">Come and see us.</h2>
+        <p><strong data-i18n="addrLab">Address</strong><br><span id="addr"></span></p>
+        <p><strong data-i18n="hoursLab">Hours</strong><br><span id="hours-line"></span></p>
+        <a class="btn btn-primary" href="#chat" data-ask style="align-self:flex-start" data-i18n="askWay">Ask the way in chat</a>
+      </div>
+      <div class="map reveal" data-i18n="map">Map goes here (the salon's Google Maps pin)</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <svg class="silk" viewBox="0 0 1600 700" preserveAspectRatio="none" aria-hidden="true" style="inset:40px 0 auto;width:100%">
+      <path opacity=".25" d="M-40 300 C 300 200, 560 420, 860 300 S 1400 160, 1660 260"><animate attributeName="d" dur="18s" repeatCount="indefinite" values="M-40 300 C 300 200, 560 420, 860 300 S 1400 160, 1660 260;M-40 260 C 320 400, 600 180, 900 320 S 1380 400, 1660 220;M-40 300 C 300 200, 560 420, 860 300 S 1400 160, 1660 260"/></path>
+      <path opacity=".14" d="M-40 360 C 280 280, 600 480, 880 360 S 1420 220, 1660 330"><animate attributeName="d" dur="22s" repeatCount="indefinite" values="M-40 360 C 280 280, 600 480, 880 360 S 1420 220, 1660 330;M-40 330 C 340 460, 580 250, 920 390 S 1360 450, 1660 290;M-40 360 C 280 280, 600 480, 880 360 S 1420 220, 1660 330"/></path>
+    </svg>
+    <div class="wrap">
+      <div class="sign-off">
+        <h2><span data-i18n="footH">Goodnight from Lune. The desk stays</span> <span class="serif-word" data-i18n="footUp">up.</span></h2>
+        <button type="button" class="ask-bar" data-ask><span class="dot"></span><span data-i18n="askBar">Ask Lune anything…</span><span class="go" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#15121A" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+      </div>
+      <div class="cols">
+        <div><span class="lab" data-i18n="visitLab">Visit</span><span id="f-addr"></span></div>
+        <div><span class="lab" data-i18n="hoursLab">Hours</span><span id="f-hours"></span></div>
+        <div><span class="lab" data-i18n="deskLab">Front desk</span><span><span data-i18n="awake">Awake now ·</span> <strong class="clock">--:--</strong></span></div>
+        <div><span class="lab" data-i18n="followLab">Follow</span><a href="#" data-i18n="ig">Instagram (sample link)</a><a href="#" data-i18n="tt">TikTok (sample link)</a><a href="#chat" class="hl" data-ask data-i18n="wa">WhatsApp: ask the desk</a></div>
+      </div>
+      <div class="moonrise">
+        <div class="mark"><b>Lune</b><i lang="ar">لون</i></div>
+        <div class="big-moon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><defs><clipPath id="mc2"><circle cx="12" cy="12" r="10"/></clipPath></defs>
+            <circle cx="12" cy="12" r="10" fill="#C99BC1"/>
+            <circle class="moon-shadow" cx="12" cy="12" r="10.4" fill="#241E2A" clip-path="url(#mc2)"/>
+          </svg>
+        </div>
+        <p class="moon-cap"><span data-i18n="tonight">Tonight over Doha:</span> <span class="moon-name"></span></p>
+      </div>
+    </div>
+    <div class="foot-strip">
+      <span data-i18n="footDemo">A demo salon. Photos are AI-generated. Prices, names and the night above are samples.</span>
+      <span>Receptionist by <a href="https://getnovaryx.com" rel="noopener">NOVARYX</a></span>
+    </div>
+  </footer>
+
+  <button type="button" class="ask-float" id="ask-float" data-ask><span class="dot breathe"></span><span data-i18n="askLune">Ask Lune</span></button>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+{
+  "demo": true,
+  "name": "Lune",
+  "name_ar": "لون",
+  "receptionist_name": "Lune front desk",
+  "receptionist_name_ar": "استقبال لون",
+  "area": "West Bay, Doha",
+  "area_ar": "الخليج الغربي، الدوحة",
+  "address": "[SALON ADDRESS]",
+  "timezone": "Asia/Qatar",
+  "currency": "QAR",
+  "hours": {
+    "sat": ["10:00", "22:00"],
+    "sun": ["10:00", "22:00"],
+    "mon": ["10:00", "22:00"],
+    "tue": ["10:00", "22:00"],
+    "wed": ["10:00", "22:00"],
+    "thu": ["10:00", "22:00"],
+    "fri": ["14:00", "22:00"]
+  },
+  "staff": [
+    { "id": "sara", "name": "Sara", "name_ar": "سارة", "skills": ["hair", "nails", "brows"] },
+    { "id": "lina", "name": "Lina", "name_ar": "لينا", "skills": ["hair", "treatments"] },
+    { "id": "maya", "name": "Maya", "name_ar": "مايا", "skills": ["lashes", "brows", "nails"] }
+  ],
+  "categories": [
+    { "id": "hair", "name": "Hair", "name_ar": "الشعر" },
+    { "id": "nails", "name": "Nails", "name_ar": "الأظافر" },
+    { "id": "lashes", "name": "Lashes and brows", "name_ar": "الرموش والحواجب" },
+    { "id": "treatments", "name": "Treatments", "name_ar": "العلاجات" }
+  ],
+  "services": [
+    { "id": "cut-blowdry", "category": "hair", "skill": "hair", "name": "Cut and blow-dry", "name_ar": "قص وتصفيف", "minutes": 60, "price": 180 },
+    { "id": "blowdry", "category": "hair", "skill": "hair", "name": "Blow-dry", "name_ar": "تصفيف بالسشوار", "minutes": 45, "price": 120 },
+    { "id": "full-colour", "category": "hair", "skill": "hair", "name": "Full colour", "name_ar": "صبغة كاملة", "minutes": 120, "price": 450, "from": true },
+    { "id": "balayage", "category": "hair", "skill": "hair", "name": "Balayage, long hair", "name_ar": "بالياج للشعر الطويل", "minutes": 180, "price": 650, "from": true },
+    { "id": "gel-manicure", "category": "nails", "skill": "nails", "name": "Gel manicure", "name_ar": "مانيكير جل", "minutes": 60, "price": 150 },
+    { "id": "pedicure", "category": "nails", "skill": "nails", "name": "Classic pedicure", "name_ar": "باديكير كلاسيك", "minutes": 50, "price": 130 },
+    { "id": "gel-removal", "category": "nails", "skill": "nails", "name": "Gel removal", "name_ar": "إزالة الجل", "minutes": 20, "price": 50 },
+    { "id": "lash-classic", "category": "lashes", "skill": "lashes", "name": "Lash extensions, classic", "name_ar": "تركيب رموش كلاسيك", "minutes": 90, "price": 250 },
+    { "id": "brow-lamination", "category": "lashes", "skill": "brows", "name": "Brow lamination", "name_ar": "لامينيشن الحواجب", "minutes": 45, "price": 200 },
+    { "id": "brow-shape-tint", "category": "lashes", "skill": "brows", "name": "Brow shape and tint", "name_ar": "تشكيل وصبغ الحواجب", "minutes": 30, "price": 90 },
+    { "id": "facial", "category": "treatments", "skill": "treatments", "name": "Hydrating facial", "name_ar": "تنظيف بشرة مرطب", "minutes": 60, "price": 300 },
+    { "id": "moroccan-bath", "category": "treatments", "skill": "treatments", "name": "Moroccan bath", "name_ar": "حمام مغربي", "minutes": 75, "price": 280 },
+    { "id": "hair-treatment", "category": "treatments", "skill": "treatments", "name": "Hair treatment", "name_ar": "علاج الشعر", "minutes": 40, "price": 160 }
+  ],
+  "policies": [
+    "Walk-ins are welcome when a chair is free. Booking holds your time.",
+    "Please cancel or move a booking at least 4 hours before.",
+    "A free 15-minute colour consultation is available before any colour service.",
+    "A WhatsApp reminder is sent the day before each booking."
+  ],
+  "faq": [
+    {
+      "q": "Is the front desk a real person?",
+      "q_ar": "هل موظف الاستقبال شخص حقيقي؟",
+      "a": "It is an AI receptionist that knows only Lune's prices, hours and services. Ask for a person at any time and the team takes over the chat.",
+      "a_ar": "إنه موظف استقبال بالذكاء الاصطناعي يعرف أسعار لون ومواعيدها وخدماتها فقط. اطلبي التحدث مع شخص في أي وقت وسيتولى الفريق المحادثة."
+    },
+    {
+      "q": "Can I book at night?",
+      "q_ar": "هل يمكنني الحجز ليلاً؟",
+      "a": "Yes. The desk books straight into the salon's calendar at any hour and sends a reminder the day before.",
+      "a_ar": "نعم. يحجز الاستقبال مباشرة في تقويم الصالون في أي ساعة ويرسل تذكيراً قبل الموعد بيوم."
+    },
+    {
+      "q": "How do I cancel or move a booking?",
+      "q_ar": "كيف ألغي أو أغيّر موعدي؟",
+      "a": "Reply to your reminder or ask the chat. Please tell us at least 4 hours before.",
+      "a_ar": "ردّي على رسالة التذكير أو اسألي في المحادثة. نرجو إبلاغنا قبل الموعد بأربع ساعات على الأقل."
+    },
+    {
+      "q": "Do you speak Arabic?",
+      "q_ar": "هل تتحدثون العربية؟",
+      "a": "Yes. The desk answers in whichever language you write in, English or Arabic.",
+      "a_ar": "نعم. يرد الاستقبال باللغة التي تكتبين بها، العربية أو الإنجليزية."
+    }
+  ]
+}

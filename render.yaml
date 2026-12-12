@@ -1,0 +1,19 @@
+# Render blueprint: one free Node web service.
+services:
+  - type: web
+    name: lune-demo
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false        # you paste it in Render; never committed
+      - key: LUNE_MODEL
+        value: claude-haiku-5-5
+      - key: LUNE_DAILY_CHAT_LIMIT
+        value: "300"
+      - key: NODE_VERSION
+        value: "22"
