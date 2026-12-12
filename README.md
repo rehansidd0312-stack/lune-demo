@@ -32,6 +32,10 @@ ANTHROPIC_API_KEY=sk-ant-...
 
 ## Put it online (Render, free)
 
+Live now at https://lune-demo.onrender.com. Render deploys from the public repo link, so after pushing a change, open the service in Render and click **Manual Deploy → Deploy latest commit**.
+
+First-time setup, for reference:
+
 1. On render.com, sign up with GitHub and allow Render to see the `lune-demo` repo.
 2. New → Blueprint → pick `lune-demo`. Render reads `render.yaml`.
 3. When it asks for `ANTHROPIC_API_KEY`, paste the key. It stays in Render, never in the repo.
