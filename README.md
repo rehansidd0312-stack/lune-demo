@@ -32,7 +32,7 @@ ANTHROPIC_API_KEY=sk-ant-...
 
 ## Put it online (Render, free)
 
-Live now at https://lune-demo.onrender.com. Render deploys from the public repo link, so after pushing a change, open the service in Render and click **Manual Deploy → Deploy latest commit**.
+Live now at https://lune-demo.onrender.com. Pushing to `main` redeploys it automatically in about 30 seconds. If a change doesn't show up, open the service in Render and click **Manual Deploy → Deploy latest commit**.
 
 First-time setup, for reference:
 
