@@ -1,0 +1,332 @@
+{
+ "real_business": true,
+ "timezone": "Asia/Qatar",
+ "currency": "QAR",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Team member 1",
+   "name_ar": "عضو الفريق 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Team member 2",
+   "name_ar": "عضو الفريق 2",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "Team member 3",
+   "name_ar": "عضو الفريق 3",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "moroccan-hammam",
+   "name": "Moroccan Hammam",
+   "name_ar": "الحمام المغربي"
+  },
+  {
+   "id": "facial",
+   "name": "Facial",
+   "name_ar": "العناية بالبشرة"
+  },
+  {
+   "id": "massage",
+   "name": "Massage",
+   "name_ar": "المساج"
+  },
+  {
+   "id": "nails",
+   "name": "Nails",
+   "name_ar": "الأظافر"
+  },
+  {
+   "id": "scrubs",
+   "name": "Scrubs",
+   "name_ar": "التقشير"
+  },
+  {
+   "id": "waxing",
+   "name": "Waxing",
+   "name_ar": "إزالة الشعر بالشمع"
+  }
+ ],
+ "services": [
+  {
+   "id": "delice-de-marrakesh",
+   "category": "moroccan-hammam",
+   "skill": "all",
+   "name": "Delice De Marrakesh",
+   "name_ar": "ديليس دي مراكش (حمام مغربي)",
+   "minutes": 30,
+   "price": 250
+  },
+  {
+   "id": "desert-charm",
+   "category": "moroccan-hammam",
+   "skill": "all",
+   "name": "Desert Charm",
+   "name_ar": "سحر الصحراء (حمام مغربي)",
+   "minutes": 60,
+   "price": 350
+  },
+  {
+   "id": "paradise-hammam-ritual",
+   "category": "moroccan-hammam",
+   "skill": "all",
+   "name": "Paradise Hammam Ritual",
+   "name_ar": "طقوس حمام بارادايس",
+   "minutes": 90,
+   "price": 550
+  },
+  {
+   "id": "express-facial",
+   "category": "facial",
+   "skill": "all",
+   "name": "Express Facial",
+   "name_ar": "تنظيف بشرة سريع",
+   "minutes": 30,
+   "price": 200
+  },
+  {
+   "id": "purifying-facial",
+   "category": "facial",
+   "skill": "all",
+   "name": "Purifying Facial",
+   "name_ar": "تنظيف بشرة منقٍّ",
+   "minutes": 60,
+   "price": 300
+  },
+  {
+   "id": "rejuvenating-facial-vitaminic",
+   "category": "facial",
+   "skill": "all",
+   "name": "Rejuvenating Facial (Vitaminic)",
+   "name_ar": "تنظيف بشرة مجدد بالفيتامينات",
+   "minutes": 60,
+   "price": 450
+  },
+  {
+   "id": "deep-pore-cleansing-facial",
+   "category": "facial",
+   "skill": "all",
+   "name": "Deep Pore Cleansing Facial",
+   "name_ar": "تنظيف عميق للمسام",
+   "minutes": 75,
+   "price": 500
+  },
+  {
+   "id": "luxurious-caviar-facial",
+   "category": "facial",
+   "skill": "all",
+   "name": "Luxurious Caviar Facial",
+   "name_ar": "تنظيف بشرة فاخر بالكافيار",
+   "minutes": 60,
+   "price": 600
+  },
+  {
+   "id": "swedish-massage",
+   "category": "massage",
+   "skill": "all",
+   "name": "Swedish Massage",
+   "name_ar": "مساج سويدي",
+   "minutes": 60,
+   "price": 280,
+   "est": true
+  },
+  {
+   "id": "aromatherapy-massage",
+   "category": "massage",
+   "skill": "all",
+   "name": "Aromatherapy Massage",
+   "name_ar": "مساج بالزيوت العطرية",
+   "minutes": 60,
+   "price": 300,
+   "est": true
+  },
+  {
+   "id": "deep-tissue-massage",
+   "category": "massage",
+   "skill": "all",
+   "name": "Deep Tissue Massage",
+   "name_ar": "مساج الأنسجة العميقة",
+   "minutes": 60,
+   "price": 300,
+   "est": true
+  },
+  {
+   "id": "mom-to-be-massage",
+   "category": "massage",
+   "skill": "all",
+   "name": "Mom To Be Massage",
+   "name_ar": "مساج للحوامل",
+   "minutes": 60,
+   "price": 280,
+   "est": true
+  },
+  {
+   "id": "foot-reflexology",
+   "category": "massage",
+   "skill": "all",
+   "name": "Foot Reflexology",
+   "name_ar": "ريفلكسولوجي القدمين",
+   "minutes": 60,
+   "price": 200,
+   "est": true
+  },
+  {
+   "id": "head-neck-shoulder-massage",
+   "category": "massage",
+   "skill": "all",
+   "name": "Head, Neck & Shoulder Massage",
+   "name_ar": "مساج الرأس والرقبة والكتفين",
+   "minutes": 20,
+   "price": 150
+  },
+  {
+   "id": "paradise-manicure",
+   "category": "nails",
+   "skill": "all",
+   "name": "Paradise Manicure",
+   "name_ar": "مانيكير بارادايس",
+   "minutes": 45,
+   "price": 80
+  },
+  {
+   "id": "paradise-pedicure",
+   "category": "nails",
+   "skill": "all",
+   "name": "Paradise Pedicure",
+   "name_ar": "باديكير بارادايس",
+   "minutes": 45,
+   "price": 100
+  },
+  {
+   "id": "deluxe-manicure",
+   "category": "nails",
+   "skill": "all",
+   "name": "Deluxe Manicure",
+   "name_ar": "مانيكير ديلوكس",
+   "minutes": 60,
+   "price": 140
+  },
+  {
+   "id": "gel-manicure",
+   "category": "nails",
+   "skill": "all",
+   "name": "Gel Manicure",
+   "name_ar": "مانيكير جل",
+   "minutes": 60,
+   "price": 140,
+   "est": true
+  },
+  {
+   "id": "chocolate-body-scrub",
+   "category": "scrubs",
+   "skill": "all",
+   "name": "Chocolate Body Scrub",
+   "name_ar": "تقشير الجسم بالشوكولاتة",
+   "minutes": 60,
+   "price": 250,
+   "est": true
+  },
+  {
+   "id": "full-leg-wax",
+   "category": "waxing",
+   "skill": "all",
+   "name": "Full Leg Wax",
+   "name_ar": "شمع الساقين كاملة",
+   "minutes": 60,
+   "price": 100,
+   "est": true
+  },
+  {
+   "id": "underarms",
+   "category": "waxing",
+   "skill": "all",
+   "name": "Underarms",
+   "name_ar": "إزالة شعر الإبط بالشمع",
+   "minutes": 60,
+   "price": 40,
+   "est": true
+  },
+  {
+   "id": "full-body-wax",
+   "category": "waxing",
+   "skill": "all",
+   "name": "Full Body Wax",
+   "name_ar": "شمع الجسم كامل",
+   "minutes": 60,
+   "price": 300,
+   "est": true
+  }
+ ],
+ "policies": [],
+ "faq": [],
+ "name": "Paradise Beauty Salon & Spa",
+ "name_ar": "بارادايس للتجميل والسبا",
+ "kind": "ladies beauty salon and spa",
+ "area": "Nuaija, Doha",
+ "area_ar": "النعيجة، الدوحة",
+ "address": "Villa 93, Nuaija, E-Ring Road (opposite Kahramaa)",
+ "hours": {
+  "sat": [
+   "10:00",
+   "22:00"
+  ],
+  "sun": [
+   "10:00",
+   "22:00"
+  ],
+  "mon": [
+   "10:00",
+   "22:00"
+  ],
+  "tue": [
+   "10:00",
+   "22:00"
+  ],
+  "wed": [
+   "10:00",
+   "22:00"
+  ],
+  "thu": [
+   "10:00",
+   "22:00"
+  ],
+  "fri": [
+   "13:00",
+   "22:00"
+  ]
+ },
+ "hours_text": "Saturday to Thursday 10 am to 10 pm, Friday 1 pm to 10 pm.",
+ "hours_text_ar": "من السبت إلى الخميس 10 صباحاً إلى 10 مساءً، والجمعة 1 ظهراً إلى 10 مساءً.",
+ "prices_source": "paradisebeauty.qa, checked 13 Dec 2026 (the site shows no currency; QAR assumed)",
+ "notes_for_ai": [
+  "Hair services are priced after a consultation: offer to pass hair questions to the team.",
+  "Real bookings for Paradise are made through their online booking page; in this demo the booking card stands in for that."
+ ],
+ "try": {
+  "en": [
+   "How much is the Moroccan hammam?",
+   "Do you have a pregnancy massage?",
+   "بكم المانيكير؟",
+   "Do you do hair colour?"
+  ],
+  "ar": [
+   "بكم الحمام المغربي؟",
+   "هل عندكم مساج للحوامل؟",
+   "How much is a pedicure?",
+   "هل تعملون صبغة شعر؟"
+  ]
+ }
+}

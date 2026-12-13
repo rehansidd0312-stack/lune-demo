@@ -1,0 +1,363 @@
+{
+ "real_business": true,
+ "timezone": "Asia/Qatar",
+ "currency": "QAR",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Team member 1",
+   "name_ar": "عضو الفريق 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Team member 2",
+   "name_ar": "عضو الفريق 2",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "Team member 3",
+   "name_ar": "عضو الفريق 3",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "hair-services",
+   "name": "Hair services",
+   "name_ar": "الشعر"
+  },
+  {
+   "id": "manicure-pedicure",
+   "name": "Manicure & Pedicure",
+   "name_ar": "المانيكير والباديكير"
+  },
+  {
+   "id": "color-nail-enhancements",
+   "name": "Color & Nail Enhancements",
+   "name_ar": "الجل والأظافر"
+  },
+  {
+   "id": "face-treatments",
+   "name": "Face Treatments",
+   "name_ar": "العناية بالبشرة"
+  },
+  {
+   "id": "body-treatment",
+   "name": "Body Treatment",
+   "name_ar": "علاجات الجسم"
+  },
+  {
+   "id": "massage-treatment",
+   "name": "Massage Treatment",
+   "name_ar": "المساج"
+  },
+  {
+   "id": "eyelashes-eyebrows-treatment",
+   "name": "Eyelashes & Eyebrows Treatment",
+   "name_ar": "الرموش والحواجب"
+  }
+ ],
+ "services": [
+  {
+   "id": "cut-wash-blow-dry-short",
+   "category": "hair-services",
+   "skill": "all",
+   "name": "Cut + Wash & Blow Dry (short)",
+   "name_ar": "قص وغسيل وسشوار (قصير)",
+   "minutes": 60,
+   "price": 320
+  },
+  {
+   "id": "cut-wash-blow-dry-medium",
+   "category": "hair-services",
+   "skill": "all",
+   "name": "Cut + Wash & Blow Dry (medium)",
+   "name_ar": "قص وغسيل وسشوار (متوسط)",
+   "minutes": 60,
+   "price": 400
+  },
+  {
+   "id": "cut-wash-blow-dry-long",
+   "category": "hair-services",
+   "skill": "all",
+   "name": "Cut + Wash & Blow Dry (long)",
+   "name_ar": "قص وغسيل وسشوار (طويل)",
+   "minutes": 60,
+   "price": 450
+  },
+  {
+   "id": "wash-blow-dry-x-long",
+   "category": "hair-services",
+   "skill": "all",
+   "name": "Wash & Blow Dry (X-Long)",
+   "name_ar": "غسيل وسشوار (طويل جداً)",
+   "minutes": 45,
+   "price": 300
+  },
+  {
+   "id": "hair-roots-color",
+   "category": "hair-services",
+   "skill": "all",
+   "name": "Hair Roots Color",
+   "name_ar": "صبغة الجذور",
+   "minutes": 120,
+   "price": 350
+  },
+  {
+   "id": "margaret-dabbs-gaara-spa-manicure",
+   "category": "manicure-pedicure",
+   "skill": "all",
+   "name": "Margaret Dabbs Gaara Spa Manicure",
+   "name_ar": "مانيكير مارغريت دابس",
+   "minutes": 45,
+   "price": 150
+  },
+  {
+   "id": "margaret-dabbs-gaara-spa-pedicure",
+   "category": "manicure-pedicure",
+   "skill": "all",
+   "name": "Margaret Dabbs Gaara Spa Pedicure",
+   "name_ar": "باديكير مارغريت دابس",
+   "minutes": 45,
+   "price": 190
+  },
+  {
+   "id": "classic-care-supreme-manicure",
+   "category": "manicure-pedicure",
+   "skill": "all",
+   "name": "Classic Care Supreme Manicure",
+   "name_ar": "مانيكير كلاسيك سوبريم",
+   "minutes": 60,
+   "price": 250
+  },
+  {
+   "id": "classic-care-supreme-pedicure",
+   "category": "manicure-pedicure",
+   "skill": "all",
+   "name": "Classic Care Supreme Pedicure",
+   "name_ar": "باديكير كلاسيك سوبريم",
+   "minutes": 60,
+   "price": 320
+  },
+  {
+   "id": "luxio-gel",
+   "category": "color-nail-enhancements",
+   "skill": "all",
+   "name": "Luxio Gel",
+   "name_ar": "جل لوكسيو",
+   "minutes": 60,
+   "price": 120
+  },
+  {
+   "id": "extension-nails-luxio-akzentz-canada",
+   "category": "color-nail-enhancements",
+   "skill": "all",
+   "name": "Extension Nails Luxio Akzentz Canada",
+   "name_ar": "تركيب أظافر لوكسيو أكسنتز",
+   "minutes": 120,
+   "price": 150
+  },
+  {
+   "id": "microneedling-facial",
+   "category": "face-treatments",
+   "skill": "all",
+   "name": "Microneedling Facial",
+   "name_ar": "تنظيف بشرة بالميكرونيدلنغ",
+   "minutes": 60,
+   "price": 790
+  },
+  {
+   "id": "epicutis-lipid-recovery-facial",
+   "category": "face-treatments",
+   "skill": "all",
+   "name": "Epicutis Lipid Recovery Facial",
+   "name_ar": "تنظيف بشرة إبيكيوتس",
+   "minutes": 50,
+   "price": 790
+  },
+  {
+   "id": "glo2facial-signature",
+   "category": "face-treatments",
+   "skill": "all",
+   "name": "Glo2Facial Signature",
+   "name_ar": "جلو 2 فيشال المميز",
+   "minutes": 45,
+   "price": 790
+  },
+  {
+   "id": "gaara-body-scrub",
+   "category": "body-treatment",
+   "skill": "all",
+   "name": "Gaara Body Scrub",
+   "name_ar": "تقشير الجسم من غارا",
+   "minutes": 60,
+   "price": 400
+  },
+  {
+   "id": "gaara-body-scrub-massage",
+   "category": "body-treatment",
+   "skill": "all",
+   "name": "Gaara Body Scrub & Massage",
+   "name_ar": "تقشير الجسم ومساج من غارا",
+   "minutes": 90,
+   "price": 650
+  },
+  {
+   "id": "relaxing-massage",
+   "category": "massage-treatment",
+   "skill": "all",
+   "name": "Relaxing Massage",
+   "name_ar": "مساج استرخاء",
+   "minutes": 60,
+   "price": 450,
+   "from": true
+  },
+  {
+   "id": "swedish-massage",
+   "category": "massage-treatment",
+   "skill": "all",
+   "name": "Swedish Massage",
+   "name_ar": "مساج سويدي",
+   "minutes": 60,
+   "price": 450,
+   "from": true
+  },
+  {
+   "id": "hot-stone-massage",
+   "category": "massage-treatment",
+   "skill": "all",
+   "name": "Hot Stone Massage",
+   "name_ar": "مساج بالأحجار الساخنة",
+   "minutes": 60,
+   "price": 500,
+   "from": true
+  },
+  {
+   "id": "deep-tissue-massage",
+   "category": "massage-treatment",
+   "skill": "all",
+   "name": "Deep Tissue Massage",
+   "name_ar": "مساج الأنسجة العميقة",
+   "minutes": 60,
+   "price": 450,
+   "from": true
+  },
+  {
+   "id": "signature-massage",
+   "category": "massage-treatment",
+   "skill": "all",
+   "name": "Signature Massage",
+   "name_ar": "المساج المميز",
+   "minutes": 60,
+   "price": 450,
+   "from": true
+  },
+  {
+   "id": "feet-massage",
+   "category": "massage-treatment",
+   "skill": "all",
+   "name": "Feet Massage",
+   "name_ar": "مساج القدمين",
+   "minutes": 20,
+   "price": 220
+  },
+  {
+   "id": "eyebrow-threading",
+   "category": "eyelashes-eyebrows-treatment",
+   "skill": "all",
+   "name": "Eyebrow Threading",
+   "name_ar": "تشكيل الحواجب بالخيط",
+   "minutes": 30,
+   "price": 40,
+   "from": true
+  },
+  {
+   "id": "eyebrow-lamination",
+   "category": "eyelashes-eyebrows-treatment",
+   "skill": "all",
+   "name": "Eyebrow Lamination",
+   "name_ar": "لامينيشن الحواجب",
+   "minutes": 30,
+   "price": 250
+  },
+  {
+   "id": "classic-1d",
+   "category": "eyelashes-eyebrows-treatment",
+   "skill": "all",
+   "name": "Classic 1D",
+   "name_ar": "رموش كلاسيك 1D",
+   "minutes": 60,
+   "price": 200,
+   "from": true
+  }
+ ],
+ "policies": [],
+ "faq": [],
+ "name": "Gaara Spa",
+ "name_ar": "غارا سبا",
+ "kind": "luxury women's day spa",
+ "area": "Porto Arabia, The Pearl, Doha",
+ "area_ar": "بورتو أرابيا، اللؤلؤة، الدوحة",
+ "address": "Marina Way 22, Tower 23, Porto Arabia, The Pearl",
+ "hours": {
+  "sat": [
+   "10:00",
+   "21:00"
+  ],
+  "sun": [
+   "10:00",
+   "21:00"
+  ],
+  "mon": [
+   "10:00",
+   "21:00"
+  ],
+  "tue": [
+   "10:00",
+   "21:00"
+  ],
+  "wed": [
+   "10:00",
+   "21:00"
+  ],
+  "thu": [
+   "12:00",
+   "20:00"
+  ],
+  "fri": [
+   "13:00",
+   "21:00"
+  ]
+ },
+ "hours_text": "Saturday to Wednesday 10 am to 9 pm, Thursday 12 to 8 pm, Friday 1 to 9 pm.",
+ "hours_text_ar": "من السبت إلى الأربعاء 10 صباحاً إلى 9 مساءً، الخميس 12 إلى 8 مساءً، الجمعة 1 إلى 9 مساءً.",
+ "prices_source": "Gaara Spa's Fresha page, checked 13 Dec 2026",
+ "notes_for_ai": [
+  "Women only.",
+  "Home service is available: QAR 150 extra within Doha, QAR 250 outside Doha.",
+  "Massage prices marked 'from' are for 60 minutes; longer sessions cost more. For exact longer prices, offer to pass the question to the team.",
+  "Real bookings for Gaara are made on Fresha; in this demo the booking card stands in for that."
+ ],
+ "try": {
+  "en": [
+   "How much is a hot stone massage?",
+   "Do you come to my home?",
+   "بكم تقشير الجسم؟",
+   "Are you open Thursday evening?"
+  ],
+  "ar": [
+   "بكم مساج الأحجار الساخنة؟",
+   "هل تقدمون خدمة منزلية؟",
+   "How much is a body scrub?",
+   "هل أنتم مفتوحون مساء الخميس؟"
+  ]
+ }
+}

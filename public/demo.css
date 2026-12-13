@@ -1,0 +1,31 @@
+/* Private per-business demo page (/d/<slug>). Reuses the chat styles from styles.css. */
+.lang-btn { border: 1px solid var(--rule); background: transparent; border-radius: 999px; padding: 8px 16px; min-height: 40px; cursor: pointer; font-family: var(--arabic); }
+.band { line-height: 1.45; }
+.d-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding-top: 36px; padding-bottom: 24px; flex-wrap: wrap; }
+.d-kicker { margin: 0 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+.d-name { margin: 0; font-size: clamp(32px, 5vw, 52px); font-weight: 600; letter-spacing: -0.025em; line-height: 1.05; }
+.d-name-ar { font-family: var(--arabic); font-weight: 500; font-size: .55em; color: var(--soft); letter-spacing: 0; }
+.d-area { margin: 8px 0 0; color: var(--soft); }
+.d-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 32px; align-items: start; padding-bottom: 40px; }
+.d-side { display: flex; flex-direction: column; gap: 18px; }
+.d-h { margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.2; }
+.d-h em { font-family: var(--serif); font-weight: 400; color: var(--accent); }
+.d-p { margin: 0; color: var(--soft); }
+.d-try { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.d-try button { border: 1px solid var(--rule); background: var(--raised); border-radius: 999px; padding: 8px 14px; cursor: pointer; font-size: 14px; }
+.d-try button:hover { border-color: var(--accent); }
+.d-card { background: var(--raised); border-radius: 20px; padding: 18px 20px; }
+.d-sub { margin: 0 0 8px; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 22px; color: var(--accent); }
+.d-cat { margin: 12px 0 2px; font-size: 13px; color: var(--soft); text-transform: uppercase; letter-spacing: .06em; }
+.d-row { display: flex; align-items: baseline; gap: 8px; padding: 5px 0; font-size: 15px; }
+.d-row .lead { flex: 1; border-bottom: 2px dotted var(--rule); transform: translateY(-4px); min-width: 16px; }
+.d-row .p { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 500; }
+.d-src { margin: 12px 0 0; font-size: 12.5px; color: var(--soft); }
+.d-chat { height: 680px; position: sticky; top: 20px; }
+.d-foot { padding-top: 24px; padding-bottom: 40px; border-top: 1px solid var(--rule); color: var(--soft); font-size: 14px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+html[lang="ar"] .d-row, html[lang="ar"] .d-h, html[lang="ar"] .d-p { font-family: var(--arabic); }
+@media (max-width: 860px) {
+  .d-main { grid-template-columns: 1fr; }
+  .d-chat { order: -1; height: 76vh; position: static; }
+  .wrap { padding: 0 18px; }
+}

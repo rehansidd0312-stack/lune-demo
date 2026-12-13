@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Private demo · AI front desk by NOVARYX</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%235B2A55'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/demo.css">
+</head>
+<body>
+  <div class="band" id="band"></div>
+
+  <header class="d-head wrap">
+    <div>
+      <p class="d-kicker" id="kicker"></p>
+      <h1 class="d-name"><span id="name"></span> <span class="d-name-ar" id="name-ar" lang="ar" dir="rtl"></span></h1>
+      <p class="d-area" id="area"></p>
+    </div>
+    <button type="button" class="lang-btn" id="lang" lang="ar">عربي</button>
+  </header>
+
+  <main class="wrap d-main">
+    <section class="d-side" aria-labelledby="intro-h">
+      <h2 id="intro-h" class="d-h"></h2>
+      <p class="d-p" id="intro"></p>
+      <ul class="d-try" id="try"></ul>
+      <div class="d-card">
+        <h3 class="d-sub" id="menu-h"></h3>
+        <div id="menu"></div>
+        <p class="d-src" id="src"></p>
+      </div>
+      <div class="d-card">
+        <h3 class="d-sub" id="hours-h"></h3>
+        <p class="d-p" id="hours"></p>
+      </div>
+    </section>
+
+    <section class="chat d-chat" id="chat" aria-label="Front desk chat">
+      <div class="chat-head">
+        <div class="avatar" aria-hidden="true"><span id="initial"></span><span class="dot"></span></div>
+        <div class="chat-title"><strong id="desk"></strong><small id="desk-sub"></small></div>
+        <span class="chat-tag">DEMO</span>
+      </div>
+      <div class="log" id="log" role="log" aria-live="polite"></div>
+      <div class="suggest" id="suggest"></div>
+      <form class="composer" id="composer" autocomplete="off">
+        <label class="sr" for="msg">Message the front desk</label>
+        <input id="msg" name="msg" maxlength="500">
+        <button class="send" type="submit" aria-label="Send">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+      <div class="credit"><span class="dot"></span><span id="credit"></span></div>
+    </section>
+  </main>
+
+  <footer class="wrap d-foot" id="foot"></footer>
+  <script src="/demo.js" type="module"></script>
+</body>
+</html>

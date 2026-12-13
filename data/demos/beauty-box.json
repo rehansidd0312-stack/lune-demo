@@ -1,0 +1,429 @@
+{
+ "real_business": true,
+ "timezone": "Asia/Qatar",
+ "currency": "QAR",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Team member 1",
+   "name_ar": "عضو الفريق 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Team member 2",
+   "name_ar": "عضو الفريق 2",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "Team member 3",
+   "name_ar": "عضو الفريق 3",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "manicure",
+   "name": "Manicure",
+   "name_ar": "المانيكير"
+  },
+  {
+   "id": "nails",
+   "name": "Nails",
+   "name_ar": "الأظافر"
+  },
+  {
+   "id": "acrylic-gel",
+   "name": "Acrylic / Gel",
+   "name_ar": "أكريليك وجل"
+  },
+  {
+   "id": "pedicure",
+   "name": "Pedicure",
+   "name_ar": "الباديكير"
+  },
+  {
+   "id": "facials",
+   "name": "Facials",
+   "name_ar": "العناية بالبشرة"
+  },
+  {
+   "id": "lashes",
+   "name": "Lashes",
+   "name_ar": "الرموش"
+  },
+  {
+   "id": "brows-lashes",
+   "name": "Brows & Lashes",
+   "name_ar": "الحواجب والرموش"
+  },
+  {
+   "id": "waxing",
+   "name": "Waxing",
+   "name_ar": "إزالة الشعر بالشمع"
+  },
+  {
+   "id": "threading",
+   "name": "Threading",
+   "name_ar": "الخيط"
+  },
+  {
+   "id": "massage",
+   "name": "Massage",
+   "name_ar": "المساج"
+  },
+  {
+   "id": "hair",
+   "name": "Hair",
+   "name_ar": "الشعر"
+  }
+ ],
+ "services": [
+  {
+   "id": "manicure",
+   "category": "manicure",
+   "skill": "all",
+   "name": "Manicure",
+   "name_ar": "مانيكير",
+   "minutes": 35,
+   "price": 88
+  },
+  {
+   "id": "gel-manicure",
+   "category": "manicure",
+   "skill": "all",
+   "name": "Gel Manicure",
+   "name_ar": "مانيكير جل",
+   "minutes": 55,
+   "price": 187
+  },
+  {
+   "id": "russian-gel-manicure",
+   "category": "manicure",
+   "skill": "all",
+   "name": "Russian Gel Manicure",
+   "name_ar": "مانيكير روسي بالجل",
+   "minutes": 90,
+   "price": 250
+  },
+  {
+   "id": "spa-voesh-gel-manicure",
+   "category": "manicure",
+   "skill": "all",
+   "name": "Spa Voesh Gel Manicure",
+   "name_ar": "مانيكير سبا فويش بالجل",
+   "minutes": 80,
+   "price": 265
+  },
+  {
+   "id": "gel-polish-removal",
+   "category": "nails",
+   "skill": "all",
+   "name": "Gel Polish Removal",
+   "name_ar": "إزالة طلاء الجل",
+   "minutes": 20,
+   "price": 44
+  },
+  {
+   "id": "extension-sculpture",
+   "category": "acrylic-gel",
+   "skill": "all",
+   "name": "Extension / Sculpture",
+   "name_ar": "تركيب أظافر / نحت",
+   "minutes": 120,
+   "price": 385
+  },
+  {
+   "id": "infill",
+   "category": "acrylic-gel",
+   "skill": "all",
+   "name": "Infill",
+   "name_ar": "تعبئة الأظافر",
+   "minutes": 90,
+   "price": 259
+  },
+  {
+   "id": "pedicure",
+   "category": "pedicure",
+   "skill": "all",
+   "name": "Pedicure",
+   "name_ar": "باديكير",
+   "minutes": 60,
+   "price": 116
+  },
+  {
+   "id": "gel-pedicure",
+   "category": "pedicure",
+   "skill": "all",
+   "name": "Gel Pedicure",
+   "name_ar": "باديكير جل",
+   "minutes": 80,
+   "price": 209
+  },
+  {
+   "id": "medical-pedi-by-footlogix",
+   "category": "pedicure",
+   "skill": "all",
+   "name": "Medical Pedi by Footlogix",
+   "name_ar": "باديكير طبي فوتلوجكس",
+   "minutes": 60,
+   "price": 253
+  },
+  {
+   "id": "oxygen-facial",
+   "category": "facials",
+   "skill": "all",
+   "name": "Oxygen Facial",
+   "name_ar": "تنظيف بشرة بالأكسجين",
+   "minutes": 60,
+   "price": 550
+  },
+  {
+   "id": "thalgo-skin-glow",
+   "category": "facials",
+   "skill": "all",
+   "name": "Thalgo Skin Glow",
+   "name_ar": "تالغو لنضارة البشرة",
+   "minutes": 45,
+   "price": 250
+  },
+  {
+   "id": "hydra-marine",
+   "category": "facials",
+   "skill": "all",
+   "name": "Hydra Marine",
+   "name_ar": "هيدرا مارين",
+   "minutes": 60,
+   "price": 418
+  },
+  {
+   "id": "classic-lash-extensions-new-set",
+   "category": "lashes",
+   "skill": "all",
+   "name": "Classic Lash Extensions - New Set",
+   "name_ar": "رموش كلاسيك - تركيب جديد",
+   "minutes": 120,
+   "price": 495
+  },
+  {
+   "id": "lash-lifting-including-tint",
+   "category": "brows-lashes",
+   "skill": "all",
+   "name": "Lash Lifting (including tint)",
+   "name_ar": "رفع الرموش مع الصبغة",
+   "minutes": 75,
+   "price": 300
+  },
+  {
+   "id": "brow-lamination-including-tint",
+   "category": "brows-lashes",
+   "skill": "all",
+   "name": "Brow Lamination (including tint)",
+   "name_ar": "لامينيشن الحواجب مع الصبغة",
+   "minutes": 75,
+   "price": 350
+  },
+  {
+   "id": "underarms",
+   "category": "waxing",
+   "skill": "all",
+   "name": "Underarms",
+   "name_ar": "إزالة شعر الإبط بالشمع",
+   "minutes": 60,
+   "price": 61,
+   "est": true
+  },
+  {
+   "id": "leg-full",
+   "category": "waxing",
+   "skill": "all",
+   "name": "Leg Full",
+   "name_ar": "شمع الساقين كاملة",
+   "minutes": 60,
+   "price": 187,
+   "est": true
+  },
+  {
+   "id": "brazilian",
+   "category": "waxing",
+   "skill": "all",
+   "name": "Brazilian",
+   "name_ar": "شمع برازيلي",
+   "minutes": 60,
+   "price": 143,
+   "est": true
+  },
+  {
+   "id": "eyebrow-shaping",
+   "category": "threading",
+   "skill": "all",
+   "name": "Eyebrow + Shaping",
+   "name_ar": "تشكيل الحواجب بالخيط",
+   "minutes": 60,
+   "price": 50,
+   "est": true
+  },
+  {
+   "id": "swedish-60-min",
+   "category": "massage",
+   "skill": "all",
+   "name": "Swedish (60 min)",
+   "name_ar": "مساج سويدي (60 دقيقة)",
+   "minutes": 60,
+   "price": 330
+  },
+  {
+   "id": "deep-tissue-60-min",
+   "category": "massage",
+   "skill": "all",
+   "name": "Deep Tissue (60 min)",
+   "name_ar": "مساج الأنسجة العميقة (60 دقيقة)",
+   "minutes": 60,
+   "price": 330
+  },
+  {
+   "id": "aromatherapy-60-min",
+   "category": "massage",
+   "skill": "all",
+   "name": "Aromatherapy (60 min)",
+   "name_ar": "مساج بالزيوت العطرية (60 دقيقة)",
+   "minutes": 60,
+   "price": 385
+  },
+  {
+   "id": "head-neck-shoulders",
+   "category": "massage",
+   "skill": "all",
+   "name": "Head, Neck & Shoulders",
+   "name_ar": "مساج الرأس والرقبة والكتفين",
+   "minutes": 30,
+   "price": 110
+  },
+  {
+   "id": "bb-signature-massage",
+   "category": "massage",
+   "skill": "all",
+   "name": "BB Signature Massage",
+   "name_ar": "مساج بيوتي بوكس المميز",
+   "minutes": 90,
+   "price": 660
+  },
+  {
+   "id": "wash-blow-dry-short",
+   "category": "hair",
+   "skill": "all",
+   "name": "Wash + Blow Dry (Short)",
+   "name_ar": "غسيل وسشوار (شعر قصير)",
+   "minutes": 60,
+   "price": 121,
+   "est": true
+  },
+  {
+   "id": "wash-blow-dry-long",
+   "category": "hair",
+   "skill": "all",
+   "name": "Wash + Blow Dry (Long)",
+   "name_ar": "غسيل وسشوار (شعر طويل)",
+   "minutes": 60,
+   "price": 165,
+   "est": true
+  },
+  {
+   "id": "wash-cut-blow-dry",
+   "category": "hair",
+   "skill": "all",
+   "name": "Wash + Cut + Blow Dry",
+   "name_ar": "غسيل وقص وسشوار",
+   "minutes": 60,
+   "price": 303,
+   "est": true
+  },
+  {
+   "id": "l-oreal-inoa-full-head-color-short",
+   "category": "hair",
+   "skill": "all",
+   "name": "L'Oreal Inoa Full Head Color (Short)",
+   "name_ar": "صبغة لوريال إينوا كاملة (شعر قصير)",
+   "minutes": 60,
+   "price": 440,
+   "est": true
+  },
+  {
+   "id": "brazilian-blowout-short",
+   "category": "hair",
+   "skill": "all",
+   "name": "Brazilian Blowout (Short)",
+   "name_ar": "برازيليان بلو آوت (شعر قصير)",
+   "minutes": 60,
+   "price": 1500,
+   "est": true
+  }
+ ],
+ "policies": [],
+ "faq": [],
+ "name": "Beauty Box",
+ "name_ar": "بيوتي بوكس",
+ "kind": "beauty salon chain with six mall branches",
+ "area": "Mall of Qatar, Doha Mall, City Center, Place Vendôme and Hyatt Plaza",
+ "area_ar": "مول قطر، الدوحة مول، سيتي سنتر، بلاس فاندوم وحياة بلازا",
+ "address": "Six mall branches: Mall of Qatar (4488 0339), Doha Mall (4447 2561), City Center ground floor (4447 2566), City Center 2nd floor (4488 0338), Place Vendôme (4418 6464), Hyatt Plaza",
+ "hours": {
+  "sat": [
+   "10:00",
+   "22:00"
+  ],
+  "sun": [
+   "10:00",
+   "22:00"
+  ],
+  "mon": [
+   "10:00",
+   "22:00"
+  ],
+  "tue": [
+   "10:00",
+   "22:00"
+  ],
+  "wed": [
+   "10:00",
+   "22:00"
+  ],
+  "thu": [
+   "10:00",
+   "22:00"
+  ],
+  "fri": [
+   "13:00",
+   "22:00"
+  ]
+ },
+ "hours_text": "All branches: Saturday to Thursday 10 am to 10 pm, Friday 1 pm to 10 pm.",
+ "hours_text_ar": "جميع الفروع: من السبت إلى الخميس 10 صباحاً إلى 10 مساءً، والجمعة 1 ظهراً إلى 10 مساءً.",
+ "prices_source": "beautybox.qa menu, checked 13 Dec 2026",
+ "notes_for_ai": [
+  "The menu is the same at every branch. Ask which branch the client prefers when they book, and give that branch's phone number from the address if they ask.",
+  "Balayage, ombre and colour correction are priced after a consultation; the Vitamin C facial has no published price. For these, offer to pass the question to the team.",
+  "Durations are not published for waxing, threading and hair services, so don't state how long those take."
+ ],
+ "try": {
+  "en": [
+   "How much is a Russian manicure?",
+   "Which branch is open on Friday morning?",
+   "بكم مساج السويدي؟",
+   "Do you do balayage?"
+  ],
+  "ar": [
+   "بكم المانيكير الروسي؟",
+   "أي فرع مفتوح يوم الجمعة صباحاً؟",
+   "How much is a Swedish massage?",
+   "هل تعملون بالياج؟"
+  ]
+ }
+}

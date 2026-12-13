@@ -16,9 +16,27 @@ try { process.loadEnvFile(path.join(here, ".env")); } catch { /* no .env: use th
 
 const PORT = Number(process.env.PORT || 4173);
 const PUBLIC = path.join(here, "public");
-const salon = JSON.parse(fs.readFileSync(path.join(here, "data", "salon.json"), "utf8"));
-const calendar = createCalendar(salon);
-const receptionist = createReceptionist(salon, calendar);
+// One "tenant" per demo: Lune (data/salon.json, the main page) plus private demos built on
+// real businesses' public menus (data/demos/<slug>.json, served at /d/<slug>).
+function makeTenant(data) {
+  const calendar = createCalendar(data);
+  return { salon: data, calendar, receptionist: createReceptionist(data, calendar) };
+}
+const readJson = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
+const tenants = new Map([["lune", makeTenant(readJson(path.join(here, "data", "salon.json")))]]);
+const DEMOS = path.join(here, "data", "demos");
+if (fs.existsSync(DEMOS)) {
+  for (const f of fs.readdirSync(DEMOS).filter((x) => x.endsWith(".json")).sort()) {
+    const slug = f.slice(0, -5);
+    if (/^[a-z0-9-]{2,40}$/.test(slug)) tenants.set(slug, makeTenant(readJson(path.join(DEMOS, f))));
+  }
+}
+const { salon, receptionist } = tenants.get("lune");
+// ?b=<slug> picks a demo; no ?b= means Lune. Unknown slug -> null.
+function tenantOf(req) {
+  const b = new URL(req.url, "http://x").searchParams.get("b");
+  return b ? tenants.get(b) || null : tenants.get("lune");
+}
 
 const TYPES = {
   ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8",
@@ -84,6 +102,8 @@ function validHistory(body) {
 }
 
 async function handleChat(req, res) {
+  const tenant = tenantOf(req);
+  if (!tenant) { res.writeHead(404, { "Content-Type": "application/json" }); return res.end(JSON.stringify({ error: "not_found" })); }
   const ip = clientIp(req);
   if (!allowed(ip)) {
     res.writeHead(429, { "Content-Type": "application/json" });
@@ -100,7 +120,7 @@ async function handleChat(req, res) {
   const emit = (event) => res.write(`data: ${JSON.stringify(event)}\n\n`);
   if (!underDailyCap()) { emit({ type: "error", code: "daily" }); return res.end(); }
   try {
-    await receptionist.respond(history, emit);
+    await tenant.receptionist.respond(history, emit);
     emit({ type: "done" });
   } catch (err) {
     let code = "server";
@@ -123,8 +143,9 @@ async function handleBook(req, res) {
   try { b = JSON.parse(await readBody(req, 4096)); } catch { return send(400, { ok: false, error: "bad_request" }); }
   const name = typeof b?.name === "string" ? b.name.trim().replace(/\s+/g, " ").slice(0, 40) : "";
   const ok = name && /^\d{4}-\d{2}-\d{2}$/.test(b.date) && /^\d{2}:\d{2}$/.test(b.time) && typeof b.service === "string" && typeof b.staff === "string";
-  if (!ok) return send(400, { ok: false, error: "bad_request" });
-  const r = calendar.book({ serviceId: b.service, date: b.date, time: b.time, staffId: b.staff, name });
+  const tenant = tenantOf(req);
+  if (!ok || !tenant) return send(400, { ok: false, error: "bad_request" });
+  const r = tenant.calendar.book({ serviceId: b.service, date: b.date, time: b.time, staffId: b.staff, name });
   send(r.ok ? 200 : 409, r);
 }
 
@@ -132,6 +153,17 @@ function serveStatic(req, res) {
   const url = new URL(req.url, "http://x");
   let rel = decodeURIComponent(url.pathname);
   if (rel === "/") rel = "/index.html";
+  const demo = rel.match(/^\/d\/([a-z0-9-]+)(\/salon\.json)?\/?$/);
+  if (demo) {
+    const t = demo[1] !== "lune" && tenants.get(demo[1]);
+    const head = { "X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-cache" };
+    if (!t) { res.writeHead(404, { "Content-Type": "text/plain", ...head }); return res.end("Not found"); }
+    if (demo[2]) { res.writeHead(200, { "Content-Type": TYPES[".json"], ...head }); return res.end(JSON.stringify(t.salon)); }
+    return fs.readFile(path.join(PUBLIC, "demo.html"), (err, data) => {
+      res.writeHead(err ? 500 : 200, { "Content-Type": TYPES[".html"], ...head });
+      res.end(err ? "Error" : data);
+    });
+  }
   if (rel === "/salon.json") {
     res.writeHead(200, { "Content-Type": TYPES[".json"], "Cache-Control": "no-cache" });
     return res.end(JSON.stringify(salon));
@@ -146,15 +178,17 @@ function serveStatic(req, res) {
 }
 
 http.createServer((req, res) => {
-  if (req.method === "POST" && req.url === "/api/chat") return void handleChat(req, res);
-  if (req.method === "GET" && req.url.startsWith("/api/slots")) {
+  const route = new URL(req.url, "http://x").pathname;
+  if (req.method === "POST" && route === "/api/chat") return void handleChat(req, res);
+  if (req.method === "GET" && route === "/api/slots") {
     const q = new URL(req.url, "http://x").searchParams;
     const date = q.get("date") || "";
-    const ok = /^\d{4}-\d{2}-\d{2}$/.test(date) && salon.services.some((s) => s.id === q.get("service"));
+    const t = tenantOf(req);
+    const ok = t && /^\d{4}-\d{2}-\d{2}$/.test(date) && t.salon.services.some((s) => s.id === q.get("service"));
     res.writeHead(ok ? 200 : 400, { "Content-Type": "application/json" });
-    return res.end(JSON.stringify(ok ? calendar.availability(q.get("service"), date, null) : { error: "bad_request" }));
+    return res.end(JSON.stringify(ok ? t.calendar.availability(q.get("service"), date, null) : { error: "bad_request" }));
   }
-  if (req.method === "POST" && req.url === "/api/book") return void handleBook(req, res);
+  if (req.method === "POST" && route === "/api/book") return void handleBook(req, res);
   if (req.method === "GET" && req.url === "/api/health") {
     res.writeHead(200, { "Content-Type": "application/json" });
     return res.end(JSON.stringify({ ok: true, model: receptionist.model }));
@@ -162,5 +196,5 @@ http.createServer((req, res) => {
   if (req.method === "GET" || req.method === "HEAD") return serveStatic(req, res);
   res.writeHead(405); res.end();
 }).listen(PORT, () => {
-  console.log(`Lune demo running at http://localhost:${PORT}  (model: ${receptionist.model})`);
+  console.log(`Lune demo running at http://localhost:${PORT}  (model: ${receptionist.model}, demos: ${[...tenants.keys()].filter((k) => k !== "lune").join(", ") || "none"})`);
 });
