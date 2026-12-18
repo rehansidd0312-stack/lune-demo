@@ -1,0 +1,317 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "America/New_York",
+ "currency": "USD",
+ "name": "Salon Vanity",
+ "kind": "hair salon",
+ "area": "Rittenhouse, Philadelphia",
+ "address": "1701 Walnut Street, 3rd Floor, Philadelphia, PA 19103 (entrance on 17th St between Walnut and Moravian Sts)",
+ "hours": {
+  "sun": null,
+  "mon": [
+   "09:00",
+   "18:00"
+  ],
+  "tue": [
+   "09:00",
+   "18:30"
+  ],
+  "wed": [
+   "09:00",
+   "18:30"
+  ],
+  "thu": [
+   "09:00",
+   "19:00"
+  ],
+  "fri": [
+   "09:00",
+   "18:00"
+  ],
+  "sat": [
+   "08:00",
+   "16:00"
+  ]
+ },
+ "hours_text": "Mon 9 am–6 pm, Tue–Wed 9 am–6:30 pm, Thu 9 am–7 pm, Fri 9 am–6 pm, Sat 8 am–4 pm. Sunday is seasonal (10 am–4 pm) and currently closed.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Stylist 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Stylist 2",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "Stylist 3",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "appointment",
+  "nouns": "appointments",
+  "book": "Book an appointment"
+ },
+ "categories": [
+  {
+   "id": "cuts",
+   "name": "Haircuts & styling"
+  },
+  {
+   "id": "color",
+   "name": "Hair color"
+  },
+  {
+   "id": "treatments",
+   "name": "Treatments"
+  },
+  {
+   "id": "texture",
+   "name": "Retexturizing"
+  },
+  {
+   "id": "extensions",
+   "name": "Extensions"
+  }
+ ],
+ "services": [
+  {
+   "id": "womens-haircut",
+   "category": "cuts",
+   "skill": "all",
+   "name": "Women's haircut",
+   "minutes": 60,
+   "price": 75,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "bang-trim",
+   "category": "cuts",
+   "skill": "all",
+   "name": "Bang trim",
+   "minutes": 15,
+   "price": 25,
+   "est": true
+  },
+  {
+   "id": "mens-haircut",
+   "category": "cuts",
+   "skill": "all",
+   "name": "Men's haircut",
+   "minutes": 45,
+   "price": 70,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "blowout",
+   "category": "cuts",
+   "skill": "all",
+   "name": "Blowout",
+   "minutes": 45,
+   "price": 60,
+   "est": true
+  },
+  {
+   "id": "updo",
+   "category": "cuts",
+   "skill": "all",
+   "name": "Updo",
+   "minutes": 60,
+   "price": 130,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "single-process",
+   "category": "color",
+   "skill": "all",
+   "name": "Single process color (root retouch)",
+   "minutes": 90,
+   "price": 80,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "all-over-color",
+   "category": "color",
+   "skill": "all",
+   "name": "All over color (roots to ends)",
+   "minutes": 120,
+   "price": 150,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "full-painted",
+   "category": "color",
+   "skill": "all",
+   "name": "Full custom painted color (balayage, highlights)",
+   "minutes": 180,
+   "price": 250,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "partial-painted",
+   "category": "color",
+   "skill": "all",
+   "name": "Partial custom painted color",
+   "minutes": 150,
+   "price": 175,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "face-frame",
+   "category": "color",
+   "skill": "all",
+   "name": "Face frame",
+   "minutes": 90,
+   "price": 125,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "gloss",
+   "category": "color",
+   "skill": "all",
+   "name": "Gloss",
+   "minutes": 45,
+   "price": 60,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "mens-camo",
+   "category": "color",
+   "skill": "all",
+   "name": "Men's camo color",
+   "minutes": 30,
+   "price": 50,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "corrective-color",
+   "category": "color",
+   "skill": "all",
+   "name": "Corrective color",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Based on consultation",
+   "est": true
+  },
+  {
+   "id": "fusio-dose",
+   "category": "treatments",
+   "skill": "all",
+   "name": "Kerastase Fusio Dose treatment",
+   "minutes": 15,
+   "price": 40,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "milbon",
+   "category": "treatments",
+   "skill": "all",
+   "name": "Milbon smoothing and repair treatment",
+   "minutes": 60,
+   "price": 150,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "keratin",
+   "category": "texture",
+   "skill": "all",
+   "name": "Cezanne Perfect Finish keratin smoothing",
+   "minutes": 300,
+   "price": 350,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "perm",
+   "category": "texture",
+   "skill": "all",
+   "name": "Permanent wave",
+   "minutes": 150,
+   "price": 250,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "japanese-straightening",
+   "category": "texture",
+   "skill": "all",
+   "name": "Japanese straightening",
+   "minutes": 330,
+   "price": null,
+   "price_note": "Based on consultation",
+   "est": true
+  },
+  {
+   "id": "halo-couture",
+   "category": "extensions",
+   "skill": "all",
+   "name": "Halo Couture instant extensions",
+   "minutes": 60,
+   "price": 325,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "great-lengths",
+   "category": "extensions",
+   "skill": "all",
+   "name": "Great Lengths extensions",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Based on consultation",
+   "est": true
+  }
+ ],
+ "prices_source": "salonvanity.com service pages (haircuts, hair color, treatments, retexturizing, extensions), checked 18 Dec 2026. Durations are estimates except retexturizing, which the site says takes 5–6 hours.",
+ "notes_for_ai": [
+  "Prices are starting points and vary with hair length, thickness and stylist level. Color services are a la carte and don't include bond builders or conditioning treatments.",
+  "A gloss is $60+ with a color service, $80+ on its own. Hot tools on a blowout are +$25. A complimentary color consultation is offered.",
+  "A valid credit card is needed to reserve. Cancel or reschedule at least 48 hours ahead; late cancellations and no-shows may be charged.",
+  "Keratin, Japanese treatments and extensions need a deposit and 4 business days' notice to change (5 business days for extensions). Extension deposits are non-refundable once hair is ordered.",
+  "Arriving more than 15 minutes late may mean rescheduling.",
+  "Discounted parking: SP+/Hyatt Centric Garage (1620 Chancellor St), Parkway Liberty Place Garage (44 S 16th St), InterPark lot (1728 Sansom St).",
+  "Gift cards are valid for 1 year, in person only. Wedding hair is also offered; pass wedding questions to the team.",
+  "Phone for appointments: (215) 925-2211."
+ ],
+ "try": {
+  "en": [
+   "How much is balayage?",
+   "Can I get a blowout Saturday morning?",
+   "What's your cancellation policy?",
+   "Where do I park?"
+  ]
+ },
+ "source_urls": [
+  "https://salonvanity.com/",
+  "https://salonvanity.com/?page_id=4979",
+  "https://salonvanity.com/?page_id=4991",
+  "https://salonvanity.com/?page_id=4997",
+  "https://salonvanity.com/?page_id=5009",
+  "https://salonvanity.com/?page_id=5000",
+  "https://salonvanity.com/salon-policies/",
+  "https://salonvanity.com/contact/"
+ ]
+}

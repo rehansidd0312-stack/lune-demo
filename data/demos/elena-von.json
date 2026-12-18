@@ -1,0 +1,61 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "Europe/London",
+ "currency": "GBP",
+ "name": "Elena Von London",
+ "kind": "hair and beauty salon",
+ "area": "Lots Road, Chelsea",
+ "address": "107 Lots Road, London SW10 0RN",
+ "hours": { "sun": null, "mon": ["08:30","18:00"], "tue": ["08:30","18:00"], "wed": ["08:30","18:00"], "thu": ["08:30","18:00"], "fri": ["08:30","18:00"], "sat": ["08:30","18:00"] },
+ "hours_text": "Mon–Sat 8:30 am–6 pm. Closed Sunday.",
+ "staff": [
+  { "id": "t1", "name": "Stylist 1", "skills": ["all"] },
+  { "id": "t2", "name": "Stylist 2", "skills": ["all"] },
+  { "id": "t3", "name": "Therapist 1", "skills": ["all"] }
+ ],
+ "copy": { "noun": "appointment", "nouns": "appointments", "book": "Book an appointment" },
+ "categories": [
+  { "id": "ladies-hair", "name": "Ladies - Haircuts & Hairdressing" },
+  { "id": "colour", "name": "Ladies - Hair Colouring & Highlights/Balayage" },
+  { "id": "men-children", "name": "Men & Children" },
+  { "id": "nails", "name": "Nails" },
+  { "id": "brows-lashes", "name": "Eyebrows & Eyelashes" },
+  { "id": "waxing", "name": "Ladies' Waxing" }
+ ],
+ "services": [
+  { "id": "wash-cut-blow-dry", "category": "ladies-hair", "skill": "all", "name": "Ladies - Wash, Haircut & Blow Dry", "minutes": 60, "price": 80, "from": true },
+  { "id": "wash-blow-dry", "category": "ladies-hair", "skill": "all", "name": "Ladies - Wash & Blow Dry", "minutes": 45, "price": 40, "from": true },
+  { "id": "hair-up", "category": "ladies-hair", "skill": "all", "name": "Ladies - Hair Up", "minutes": 60, "price": 105, "from": true },
+  { "id": "fringe-trim", "category": "ladies-hair", "skill": "all", "name": "Ladies - Fringe Trim", "minutes": 15, "price": 30 },
+  { "id": "brazilian-blow-dry", "category": "ladies-hair", "skill": "all", "name": "Ladies - Brazilian Blow Dry", "minutes": 120, "price": 200, "from": true },
+  { "id": "hair-scalp-package", "category": "ladies-hair", "skill": "all", "name": "Ladies - Hair & Scalp Package", "minutes": 40, "price": 85 },
+  { "id": "root-tint", "category": "colour", "skill": "all", "name": "Ladies - Root Tint", "minutes": 75, "price": 70, "from": true },
+  { "id": "colour-gloss", "category": "colour", "skill": "all", "name": "Ladies - Colour Touch / Gloss", "minutes": 60, "price": 60, "from": true },
+  { "id": "half-head-highlights", "category": "colour", "skill": "all", "name": "Ladies - Half Head Highlights/Balayage", "minutes": 150, "price": 170, "from": true },
+  { "id": "full-head-highlights", "category": "colour", "skill": "all", "name": "Ladies - Full Head Highlights/Balayage", "minutes": 210, "price": 220, "from": true, "price_note": "3 to 4 hours" },
+  { "id": "ultimate-blonde", "category": "colour", "skill": "all", "name": "Ultimate Blonde", "minutes": 300, "price": 440, "from": true, "price_note": "1 to 5 hours" },
+  { "id": "toner", "category": "colour", "skill": "all", "name": "Add On - Toner", "minutes": 25, "price": 40, "price_note": "Only as an add-on to highlights" },
+  { "id": "men-cut", "category": "men-children", "skill": "all", "name": "Men - Wash, Haircut & Finish", "minutes": 60, "price": 60, "from": true },
+  { "id": "children-cut", "category": "men-children", "skill": "all", "name": "Children - Wash, Haircut & Blow Dry", "minutes": 60, "price": 50, "from": true },
+  { "id": "gel-manicure", "category": "nails", "skill": "all", "name": "Gel Manicure", "minutes": 60, "price": 60 },
+  { "id": "gel-pedicure", "category": "nails", "skill": "all", "name": "Gel Pedicure", "minutes": 60, "price": 70 },
+  { "id": "gel-removal", "category": "nails", "skill": "all", "name": "Gel Removal", "minutes": 30, "price": 20 },
+  { "id": "lash-lift-tint", "category": "brows-lashes", "skill": "all", "name": "Lash Lift & Tint", "minutes": 75, "price": 70 },
+  { "id": "brow-lash-tint", "category": "brows-lashes", "skill": "all", "name": "Eyebrow & Eyelash Tinting", "minutes": 30, "price": 20, "from": true },
+  { "id": "hollywood-wax", "category": "waxing", "skill": "all", "name": "Ladies' Waxing - Hollywood (Hot Wax)", "minutes": 45, "price": 55 }
+ ],
+ "prices_source": "Elena Von London's Fresha page, checked 18 Dec 2026",
+ "notes_for_ai": [
+  "A patch test is required before colour services (root tint, highlights/balayage, hairline & parting lights, Ultimate Blonde).",
+  "Prices marked 'from' depend on hair length and the stylist; for an exact price, offer to pass the question to the team.",
+  "Brazilian Blow Dry aftercare: don't wash your hair for 72 hours, don't wet it, tie it up or use products until after the first wash, and use sulphate-free shampoo. It reduces frizz but is not a straightening treatment.",
+  "Other menu items: Ladies - Bespoke Scalp Remedy £50 (20 min), Ladies - Hair Treatment £50 (20 min), Hairline & Parting Lights from £120 (2 h), Tape-In Hair Extensions £15 (10 min), Paraffin Wax Treatment - Hands £20 (20 min).",
+  "More waxing: Brazilian (hot wax) £50, Bikini from £30, Leg (strip) from £35, Arm & Underarm from £30, Underarm £20, Face £15.",
+  "Rated 4.9 from over 1,000 reviews on Fresha. Real bookings are made on Fresha; in this demo the booking card stands in for that."
+ ],
+ "try": { "en": [ "How much are full head highlights?", "Do I need a patch test before colour?", "Can I get a blow dry Saturday morning?", "Are you open on Sunday?" ] },
+ "source_urls": [
+  "https://www.fresha.com/a/elena-von-london-london-107-lots-road-j3ewjc7o"
+ ]
+}

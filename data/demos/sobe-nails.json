@@ -1,0 +1,291 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "America/New_York",
+ "currency": "USD",
+ "name": "Sobe Nails & Spa",
+ "kind": "nail salon and spa",
+ "area": "Miami Beach",
+ "address": "1650 Alton Rd, Miami Beach, FL 33139",
+ "hours": {
+  "sun": [
+   "10:00",
+   "18:00"
+  ],
+  "mon": [
+   "09:00",
+   "20:00"
+  ],
+  "tue": [
+   "09:00",
+   "20:00"
+  ],
+  "wed": [
+   "09:00",
+   "20:00"
+  ],
+  "thu": [
+   "09:00",
+   "20:00"
+  ],
+  "fri": [
+   "09:00",
+   "20:00"
+  ],
+  "sat": [
+   "09:00",
+   "20:00"
+  ]
+ },
+ "hours_text": "Monday to Saturday 9 am to 8 pm, Sunday 10 am to 6 pm.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Technician 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Technician 2",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "Technician 3",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "appointment",
+  "nouns": "appointments",
+  "book": "Book an appointment"
+ },
+ "categories": [
+  {
+   "id": "nails",
+   "name": "Nails"
+  },
+  {
+   "id": "lashes-brows",
+   "name": "Lashes & brows"
+  },
+  {
+   "id": "wax-massage",
+   "name": "Waxing & massage"
+  },
+  {
+   "id": "hair",
+   "name": "Hair"
+  }
+ ],
+ "services": [
+  {
+   "id": "manicure",
+   "category": "nails",
+   "skill": "all",
+   "name": "Manicure",
+   "minutes": 30,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "pedicure",
+   "category": "nails",
+   "skill": "all",
+   "name": "Pedicure",
+   "minutes": 45,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "gel-manicure",
+   "category": "nails",
+   "skill": "all",
+   "name": "Gel manicure",
+   "minutes": 45,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "gel-pedicure",
+   "category": "nails",
+   "skill": "all",
+   "name": "Gel pedicure",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "vip-spa-pedicure",
+   "category": "nails",
+   "skill": "all",
+   "name": "VIP spa pedicure",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "acrylic",
+   "category": "nails",
+   "skill": "all",
+   "name": "Acrylic nails",
+   "minutes": 75,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "dip",
+   "category": "nails",
+   "skill": "all",
+   "name": "Dipping color",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "pink-white",
+   "category": "nails",
+   "skill": "all",
+   "name": "Pink & white",
+   "minutes": 75,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "lash-extensions",
+   "category": "lashes-brows",
+   "skill": "all",
+   "name": "Eyelash extensions (full set)",
+   "minutes": 120,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "volume-lashes",
+   "category": "lashes-brows",
+   "skill": "all",
+   "name": "3D volume lashes",
+   "minutes": 120,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "lash-lift",
+   "category": "lashes-brows",
+   "skill": "all",
+   "name": "Lash lift",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "microblading",
+   "category": "lashes-brows",
+   "skill": "all",
+   "name": "Microblading",
+   "minutes": 120,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "threading",
+   "category": "lashes-brows",
+   "skill": "all",
+   "name": "Eyebrow threading",
+   "minutes": 15,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "brow-wax",
+   "category": "wax-massage",
+   "skill": "all",
+   "name": "Eyebrow wax",
+   "minutes": 15,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "body-wax",
+   "category": "wax-massage",
+   "skill": "all",
+   "name": "Full body waxing",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "body-massage",
+   "category": "wax-massage",
+   "skill": "all",
+   "name": "Body massage",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "womens-cut",
+   "category": "hair",
+   "skill": "all",
+   "name": "Women's haircut",
+   "minutes": 45,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  },
+  {
+   "id": "mens-cut",
+   "category": "hair",
+   "skill": "all",
+   "name": "Men's haircut",
+   "minutes": 30,
+   "price": null,
+   "price_note": "Ask the salon",
+   "est": true
+  }
+ ],
+ "prices_source": "No prices are published. Services from sobenailspamiamibeach.com services page, checked 18 Dec 2026.",
+ "notes_for_ai": [
+  "Prices are not published on their site. Offer to pass price questions to the salon.",
+  "Hours: Monday to Saturday 9 am to 8 pm, Sunday 10 am to 6 pm.",
+  "Besides nails they offer lashes, brows (including microblading, PMU brows, lash and brow tinting), waxing, massage, facials and women's, men's and kids' hair.",
+  "They say sanitation is a top priority and they follow beauty spa sanitation guidelines.",
+  "Phone: 305-534-2998 or 678-296-5595. Email: tran08@yahoo.com.",
+  "Walk-in and deposit policies are not published. Don't confirm them; offer to ask the salon."
+ ],
+ "try": {
+  "en": [
+   "How much is a gel mani and pedi?",
+   "Can I come in Sunday afternoon?",
+   "Do you do lash extensions?",
+   "Can I book two pedicures together for 5 pm?"
+  ]
+ },
+ "source_urls": [
+  "https://sobenailspamiamibeach.com/",
+  "https://sobenailspamiamibeach.com/service",
+  "https://sobenailspamiamibeach.com/about"
+ ]
+}

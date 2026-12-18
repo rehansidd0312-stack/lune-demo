@@ -1,0 +1,189 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "America/New_York",
+ "currency": "USD",
+ "name": "Blue Magic Pools",
+ "kind": "swimming pool repair company",
+ "area": "Kendall, Miami",
+ "address": "16727 SW 117th Ave, Miami, FL 33177",
+ "hours": {
+  "sun": [
+   "07:00",
+   "19:00"
+  ],
+  "mon": [
+   "07:00",
+   "19:00"
+  ],
+  "tue": [
+   "07:00",
+   "19:00"
+  ],
+  "wed": [
+   "07:00",
+   "19:00"
+  ],
+  "thu": [
+   "07:00",
+   "19:00"
+  ],
+  "fri": [
+   "07:00",
+   "19:00"
+  ],
+  "sat": [
+   "07:00",
+   "19:00"
+  ]
+ },
+ "hours_text": "Open every day, 7 am to 7 pm.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Technician 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Technician 2",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "visit",
+  "nouns": "visits",
+  "book": "Book a visit"
+ },
+ "categories": [
+  {
+   "id": "repairs",
+   "name": "Repairs"
+  },
+  {
+   "id": "equipment",
+   "name": "Equipment"
+  },
+  {
+   "id": "renovation",
+   "name": "Resurfacing & renovation"
+  }
+ ],
+ "services": [
+  {
+   "id": "leak-detection",
+   "category": "repairs",
+   "skill": "all",
+   "name": "Pool leak detection",
+   "minutes": 90,
+   "price": null,
+   "price_note": "Quote on request",
+   "est": true
+  },
+  {
+   "id": "leak-repair",
+   "category": "repairs",
+   "skill": "all",
+   "name": "Pool leak repair",
+   "minutes": 120,
+   "price": null,
+   "price_note": "Free quote after we see the pool",
+   "est": true
+  },
+  {
+   "id": "pipe-repair",
+   "category": "repairs",
+   "skill": "all",
+   "name": "Pipe repair",
+   "minutes": 120,
+   "price": null,
+   "price_note": "Free quote after we see the pool",
+   "est": true
+  },
+  {
+   "id": "tile-repair",
+   "category": "repairs",
+   "skill": "all",
+   "name": "Pool tile repair",
+   "minutes": 120,
+   "price": null,
+   "price_note": "Free quote after we see the pool",
+   "est": true
+  },
+  {
+   "id": "skimmer-replacement",
+   "category": "equipment",
+   "skill": "all",
+   "name": "Skimmer replacement",
+   "minutes": 120,
+   "price": null,
+   "price_note": "Free quote after we see the pool",
+   "est": true
+  },
+  {
+   "id": "light-replacement",
+   "category": "equipment",
+   "skill": "all",
+   "name": "Pool light replacement",
+   "minutes": 90,
+   "price": null,
+   "price_note": "Free quote after we see the pool",
+   "est": true
+  },
+  {
+   "id": "inspection",
+   "category": "repairs",
+   "skill": "all",
+   "name": "Pool inspection visit",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Quote on request",
+   "est": true
+  },
+  {
+   "id": "resurfacing",
+   "category": "renovation",
+   "skill": "all",
+   "name": "Pool resurfacing",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Estimate visit, quote after inspection",
+   "est": true
+  },
+  {
+   "id": "renovation",
+   "category": "renovation",
+   "skill": "all",
+   "name": "Pool renovation",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Estimate visit, quote after inspection",
+   "est": true
+  }
+ ],
+ "prices_source": "No prices are published. Services are taken from the Blue Magic Pools Google Maps listing (category: swimming pool repair service) and the services its customers name in reviews, checked 18 Dec 2026.",
+ "notes_for_ai": [
+  "Prices are not published. Every job is quoted after a technician looks at the pool; offer to book a visit or pass the question to the team.",
+  "Based at 16727 SW 117th Ave, Miami (Kendall area). For whether a specific neighborhood is covered, offer to check with the team.",
+  "Listed hours are 7 am to 7 pm, seven days a week.",
+  "Rated 5.0 on Google from about 700 reviews; customers most often mention leak repair, leak detection and resurfacing.",
+  "Phone: +1 786-251-2470.",
+  "Licensing, insurance, warranty and emergency call-out details are not published. Don't confirm them; offer to ask the team."
+ ],
+ "try": {
+  "en": [
+   "My pool is losing water, can you find the leak?",
+   "How much does resurfacing cost?",
+   "Can someone come out tomorrow morning?",
+   "Do you replace pool lights?"
+  ]
+ },
+ "source_urls": [
+  "https://www.google.com/maps/place/Blue+Magic+Pools/@25.6132318,-80.3813543,17z",
+  "https://www.yelp.com/search?find_desc=Blue+Magic+Pools&find_loc=Miami%2C+FL+33177"
+ ]
+}

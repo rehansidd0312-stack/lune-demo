@@ -1,0 +1,57 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "Europe/London",
+ "currency": "GBP",
+ "name": "M&R Plumbing & Heating",
+ "kind": "plumbing, heating and boiler company",
+ "area": "Horwich, Bolton",
+ "address": "290 Chorley New Road, Horwich, Bolton BL6 5NY",
+ "hours": { "sun": null, "mon": ["08:00","17:00"], "tue": ["08:00","17:00"], "wed": ["08:00","17:00"], "thu": ["08:00","17:00"], "fri": ["08:00","17:00"], "sat": ["08:00","17:00"] },
+ "hours_text": "Mon–Sat 8 am–5 pm, closed Sunday. 24-hour emergency call-outs.",
+ "staff": [
+  { "id": "t1", "name": "Engineer 1", "skills": ["all"] },
+  { "id": "t2", "name": "Engineer 2", "skills": ["all"] }
+ ],
+ "copy": { "noun": "visit", "nouns": "visits", "book": "Book a visit" },
+ "categories": [
+  { "id": "boilers", "name": "Boilers" },
+  { "id": "heating", "name": "Heating & plumbing" },
+  { "id": "plans", "name": "Care plans" }
+ ],
+ "services": [
+  { "id": "boiler-service", "category": "boilers", "skill": "all", "name": "Annual boiler service", "minutes": 60, "price": null, "price_note": "Price on request" },
+  { "id": "boiler-repair", "category": "boilers", "skill": "all", "name": "Boiler repair (all makes and models)", "minutes": 60, "est": true, "price": null, "price_note": "Clear quote before any work starts" },
+  { "id": "boiler-install", "category": "boilers", "skill": "all", "name": "New boiler installation quote", "minutes": 45, "est": true, "price": null, "price_note": "Free online quote" },
+  { "id": "gas-safety-cert", "category": "boilers", "skill": "all", "name": "Gas safety certificate", "minutes": 45, "est": true, "price": null, "price_note": "Price on request" },
+  { "id": "emergency-callout", "category": "boilers", "skill": "all", "name": "Emergency call-out", "minutes": 60, "est": true, "price": null, "price_note": "Priced after diagnosis" },
+  { "id": "powerflush", "category": "heating", "skill": "all", "name": "Powerflush", "minutes": 360, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "underfloor-heating", "category": "heating", "skill": "all", "name": "Underfloor heating", "minutes": 60, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "air-con", "category": "heating", "skill": "all", "name": "Air conditioning installation", "minutes": 60, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "plumbing", "category": "heating", "skill": "all", "name": "Plumbing and bathrooms", "minutes": 60, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "commercial", "category": "heating", "skill": "all", "name": "Commercial boilers, heating and plumbing", "minutes": 60, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "bronze-plan", "category": "plans", "skill": "all", "name": "Bronze Essential Boiler Service plan (per month)", "minutes": 60, "est": true, "price": 9, "price_note": "£9.00 a month: annual service, electronic certificate, CO check" },
+  { "id": "silver-plan", "category": "plans", "skill": "all", "name": "Silver Heating System Cover (per month)", "minutes": 60, "est": true, "price": 25, "price_note": "£25.00 a month; T&Cs apply" },
+  { "id": "gold-plan", "category": "plans", "skill": "all", "name": "Gold Whole Home Cover (per month)", "minutes": 60, "est": true, "price": 30, "price_note": "£30.00 a month, includes priority response; T&Cs apply" },
+  { "id": "landlord-plan", "category": "plans", "skill": "all", "name": "Landlord boiler cover plan", "minutes": 60, "est": true, "price": null, "price_note": "Ask for landlord plan pricing" }
+ ],
+ "prices_source": "mr-group.co.uk domestic boiler cover plans page, checked 18 Dec 2026. No service, repair or call-out prices are published. Hours from the Which? Trusted Traders listing.",
+ "notes_for_ai": [
+  "All engineers are Gas Safe and OFTEC registered. Worcester Bosch Accredited Installer and Service Partner. Which? Trusted Trader.",
+  "Areas covered: Blackburn, Bolton, Bury, Chorley, Horwich, Manchester, Oldham, Preston, Rochdale, Salford and Wigan.",
+  "24-hour emergency call-outs. No response time is published; they aim to respond promptly depending on availability.",
+  "Up to a 12-year guarantee on selected Worcester Bosch boilers.",
+  "A standard boiler service usually takes 45 minutes to 1 hour.",
+  "Finance through Novuna Personal Finance, including 0% options; subject to status and credit check, 14-day cooling-off period.",
+  "Care plans: Bronze £9/month, Bronze+ boiler cover bolt-on (£6 extra for new boilers, £11 extra for existing), Silver £25/month, Gold £30/month, Gold Bespoke from £35/month (call for quote). The site also shows a 'from £17.50 a month' banner, so offer to confirm exact plan pricing with the team.",
+  "Phone: Bolton 01204 690957, Wigan 01942 504080."
+ ],
+ "try": { "en": [ "How much is your boiler cover?", "Do you cover Wigan?", "My boiler's stopped, can someone come out tonight?", "Can I speak to someone about a new boiler?" ] },
+ "source_urls": [
+  "https://www.mr-group.co.uk/",
+  "https://mr-group.co.uk/boiler-servicing-bolton/",
+  "https://mr-group.co.uk/boiler-repairs-bolton/",
+  "https://mr-group.co.uk/domestic-boiler-cover-plans/",
+  "https://trustedtraders.which.co.uk/businesses/m-r-plumbing-heating-ltd"
+ ]
+}

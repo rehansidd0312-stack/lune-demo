@@ -1,0 +1,184 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "America/New_York",
+ "currency": "USD",
+ "name": "Southern Tree Pros",
+ "kind": "tree service company",
+ "area": "Vinings and Buckhead, Atlanta",
+ "address": "2743 Orchard Knob Dr, Atlanta, GA 30339",
+ "hours": {
+  "sun": null,
+  "mon": [
+   "07:30",
+   "17:30"
+  ],
+  "tue": [
+   "07:30",
+   "17:30"
+  ],
+  "wed": [
+   "07:30",
+   "17:30"
+  ],
+  "thu": [
+   "07:30",
+   "17:30"
+  ],
+  "fri": [
+   "07:30",
+   "17:30"
+  ],
+  "sat": null
+ },
+ "hours_text": "Monday to Friday, 7:30 am to 5:30 pm. Closed Saturday and Sunday.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Crew 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Crew 2",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "estimate",
+  "nouns": "estimates",
+  "book": "Book an estimate visit"
+ },
+ "categories": [
+  {
+   "id": "trees",
+   "name": "Tree work"
+  },
+  {
+   "id": "storm",
+   "name": "Storm & emergency"
+  },
+  {
+   "id": "land",
+   "name": "Land & landscape"
+  }
+ ],
+ "services": [
+  {
+   "id": "tree-removal",
+   "category": "trees",
+   "skill": "all",
+   "name": "Tree removal",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Estimate visit, quote on site",
+   "est": true
+  },
+  {
+   "id": "pruning",
+   "category": "trees",
+   "skill": "all",
+   "name": "Tree and shrub pruning",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Estimate visit, quote on site",
+   "est": true
+  },
+  {
+   "id": "stump-removal",
+   "category": "trees",
+   "skill": "all",
+   "name": "Stump removal",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Estimate visit, quote on site",
+   "est": true
+  },
+  {
+   "id": "tree-health-check",
+   "category": "trees",
+   "skill": "all",
+   "name": "Tree health check",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Quote on request",
+   "est": true
+  },
+  {
+   "id": "storm-service",
+   "category": "storm",
+   "skill": "all",
+   "name": "Emergency storm service",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Call for emergency availability",
+   "est": true
+  },
+  {
+   "id": "land-clearing",
+   "category": "land",
+   "skill": "all",
+   "name": "Land clearing",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Estimate visit, quote on site",
+   "est": true
+  },
+  {
+   "id": "excavating",
+   "category": "land",
+   "skill": "all",
+   "name": "Excavating",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Estimate visit, quote on site",
+   "est": true
+  },
+  {
+   "id": "demolition",
+   "category": "land",
+   "skill": "all",
+   "name": "Demolition",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Estimate visit, quote on site",
+   "est": true
+  },
+  {
+   "id": "mulching",
+   "category": "land",
+   "skill": "all",
+   "name": "Colored and natural mulching",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Quote on request",
+   "est": true
+  }
+ ],
+ "prices_source": "No prices are published. Services are from the company's own description on its Angi profile and its Google Maps listing and posts, checked 18 Dec 2026.",
+ "notes_for_ai": [
+  "Prices are not published. Jobs are quoted after an estimate visit; offer to book one.",
+  "Based at 2743 Orchard Knob Dr, Atlanta (Vinings). Listings name Alpharetta, Johns Creek, Marietta, Milton, Sandy Springs, Smyrna and Vinings among the areas served; the owner also posts about Buckhead and Metro Atlanta.",
+  "Office hours: Monday to Friday 7:30 am to 5:30 pm. Closed weekends.",
+  "Offers emergency storm service. For an urgent fallen tree, offer to alert the team right away.",
+  "They also produce colored landscape mulch.",
+  "Whether estimates are free, and licensing or insurance details, are not confirmed on their own pages. Don't promise them; offer to ask the team.",
+  "Phone: +1 770-841-1684."
+ ],
+ "try": {
+  "en": [
+   "A limb came down in the storm last night, can you help?",
+   "How much to remove a big oak near the house?",
+   "My Japanese maple leaves look scorched, can someone check it?",
+   "Do you cover Sandy Springs?"
+  ]
+ },
+ "source_urls": [
+  "https://www.google.com/maps/place/Southern+Tree+Pros/@33.8516805,-84.4744192,17z",
+  "https://www.angi.com/companylist/us/ga/atlanta/southern-tree-pros-reviews-8894361.htm"
+ ]
+}

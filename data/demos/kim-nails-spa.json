@@ -1,0 +1,309 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "America/Toronto",
+ "currency": "CAD",
+ "name": "Kim Nails and Spa",
+ "kind": "nail salon and spa",
+ "area": "Queen St W (Parkdale), Toronto",
+ "address": "1205 Queen Street West, Unit #6 (corner of Dufferin & Queen), Toronto, ON",
+ "hours": {
+  "sun": [
+   "10:00",
+   "18:00"
+  ],
+  "mon": [
+   "10:00",
+   "20:00"
+  ],
+  "tue": [
+   "10:00",
+   "20:00"
+  ],
+  "wed": [
+   "10:00",
+   "20:00"
+  ],
+  "thu": [
+   "10:00",
+   "20:00"
+  ],
+  "fri": [
+   "10:00",
+   "20:00"
+  ],
+  "sat": [
+   "10:00",
+   "18:00"
+  ]
+ },
+ "hours_text": "Mon–Fri 10 am–8 pm, Sat–Sun 10 am–6 pm.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Technician 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Technician 2",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "Technician 3",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "appointment",
+  "nouns": "appointments",
+  "book": "Book an appointment"
+ },
+ "categories": [
+  {
+   "id": "hands-feet",
+   "name": "Hand & Foot Care"
+  },
+  {
+   "id": "nails",
+   "name": "Artificial Nails"
+  },
+  {
+   "id": "waxing",
+   "name": "Waxing & Threading"
+  },
+  {
+   "id": "lashes",
+   "name": "Eyelash Extensions"
+  },
+  {
+   "id": "facials",
+   "name": "Facials"
+  },
+  {
+   "id": "kids",
+   "name": "Kids (under 12)"
+  }
+ ],
+ "services": [
+  {
+   "id": "manicure",
+   "category": "hands-feet",
+   "skill": "all",
+   "name": "Manicure",
+   "minutes": 30,
+   "price": 22,
+   "est": true
+  },
+  {
+   "id": "pedicure",
+   "category": "hands-feet",
+   "skill": "all",
+   "name": "Pedicure",
+   "minutes": 45,
+   "price": 38,
+   "est": true
+  },
+  {
+   "id": "mani-pedi",
+   "category": "hands-feet",
+   "skill": "all",
+   "name": "Manicure & Pedicure",
+   "minutes": 75,
+   "price": 55,
+   "est": true
+  },
+  {
+   "id": "shellac-gel-colour",
+   "category": "hands-feet",
+   "skill": "all",
+   "name": "Shellac Gel Colour",
+   "minutes": 30,
+   "price": 30,
+   "est": true
+  },
+  {
+   "id": "manicure-shellac",
+   "category": "hands-feet",
+   "skill": "all",
+   "name": "Manicure Shellac",
+   "minutes": 45,
+   "price": 40,
+   "est": true
+  },
+  {
+   "id": "pedicure-shellac",
+   "category": "hands-feet",
+   "skill": "all",
+   "name": "Pedicure Shellac",
+   "minutes": 60,
+   "price": 55,
+   "est": true
+  },
+  {
+   "id": "hand-polish-change",
+   "category": "hands-feet",
+   "skill": "all",
+   "name": "Hand Polish Change",
+   "minutes": 15,
+   "price": 15,
+   "est": true
+  },
+  {
+   "id": "toe-polish-change",
+   "category": "hands-feet",
+   "skill": "all",
+   "name": "Toe Polish Change",
+   "minutes": 15,
+   "price": 17,
+   "est": true
+  },
+  {
+   "id": "paraffin-hands",
+   "category": "hands-feet",
+   "skill": "all",
+   "name": "Paraffin Treatment for Hands",
+   "minutes": 15,
+   "price": 15,
+   "est": true
+  },
+  {
+   "id": "bio-gel-full-set-shellac",
+   "category": "nails",
+   "skill": "all",
+   "name": "Bio Gel Full Set with Shellac",
+   "minutes": 90,
+   "price": 75,
+   "est": true
+  },
+  {
+   "id": "bio-gel-refill-shellac",
+   "category": "nails",
+   "skill": "all",
+   "name": "Bio Gel Refill with Shellac",
+   "minutes": 75,
+   "price": 60,
+   "est": true
+  },
+  {
+   "id": "bio-gel-full-set-polish",
+   "category": "nails",
+   "skill": "all",
+   "name": "Bio Gel Full Set with Polish",
+   "minutes": 90,
+   "price": 60,
+   "est": true
+  },
+  {
+   "id": "eyebrows",
+   "category": "waxing",
+   "skill": "all",
+   "name": "Eyebrows",
+   "minutes": 15,
+   "price": 13,
+   "est": true
+  },
+  {
+   "id": "tint-eyebrow-wax",
+   "category": "waxing",
+   "skill": "all",
+   "name": "Tinting Eyebrow & Wax",
+   "minutes": 30,
+   "price": 32,
+   "est": true
+  },
+  {
+   "id": "full-leg-wax",
+   "category": "waxing",
+   "skill": "all",
+   "name": "Full Leg Wax",
+   "minutes": 45,
+   "price": 45,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "brazilian",
+   "category": "waxing",
+   "skill": "all",
+   "name": "Brazilian",
+   "minutes": 30,
+   "price": 40,
+   "from": true,
+   "est": true
+  },
+  {
+   "id": "lash-full-set",
+   "category": "lashes",
+   "skill": "all",
+   "name": "Eyelash Full Set (unlimited)",
+   "minutes": 120,
+   "price": 120,
+   "est": true
+  },
+  {
+   "id": "lash-refill",
+   "category": "lashes",
+   "skill": "all",
+   "name": "Eyelash Refill",
+   "minutes": 60,
+   "price": 80,
+   "est": true
+  },
+  {
+   "id": "rebalancing-facial",
+   "category": "facials",
+   "skill": "all",
+   "name": "Rebalancing Facial (deep cleansing)",
+   "minutes": 45,
+   "price": 40,
+   "est": true
+  },
+  {
+   "id": "marine-facial",
+   "category": "facials",
+   "skill": "all",
+   "name": "Marine Facial",
+   "minutes": 60,
+   "price": 65,
+   "est": true
+  },
+  {
+   "id": "kids-mani-pedi",
+   "category": "kids",
+   "skill": "all",
+   "name": "Kids Manicure & Pedicure (under 12)",
+   "minutes": 45,
+   "price": 40,
+   "est": true
+  }
+ ],
+ "prices_source": "Kim Nails and Spa's own menu (kimnailsspa.ca, archived copy from Aug 2026; the live site is now suspended). Hours from the Parkdale Village BIA directory. Checked 18 Dec 2026.",
+ "notes_for_ai": [
+  "Payment: debit and cash only (no credit card), as stated on the salon's own website.",
+  "Located at 1205 Queen St W, Unit #6, at the corner of Dufferin & Queen.",
+  "Artificial nail prices include polish. Extra length on bio gel costs $5 and up.",
+  "Other listed prices: French $10+, remove shellac gel $10, remove artificial nails $15, fix 1 nail (bio) $10, shellac colour change on bio $40, bio gel refill no colour $45, eyelash removal $20, eyelash tinting $35, upper lip $7, chin $12, full face $40, side burns $15, half leg $30+, half arm $25+, full arm $35, under arm $18, bikini $25+, chest $35, stomach $15, back $35+, paraffin for toes $15.",
+  "Treatment times are not published; slot lengths in this demo are estimates.",
+  "Phone: (416) 588-3386. Email: info@kimnailsandspa.com."
+ ],
+ "try": {
+  "en": [
+   "How much is a shellac manicure?",
+   "Can I get a mani-pedi Sunday afternoon?",
+   "Do you take credit card?",
+   "How much is an eyelash full set?"
+  ]
+ },
+ "source_urls": [
+  "https://web.archive.org/web/20260808035715/https://www.kimnailsspa.ca/",
+  "https://parkdalevillagebia.com/business-directory/kim-nails-spa"
+ ]
+}

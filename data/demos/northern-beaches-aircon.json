@@ -1,0 +1,174 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "Australia/Sydney",
+ "currency": "AUD",
+ "name": "Northern Beaches Air Conditioning",
+ "kind": "family-owned air conditioning and heating company",
+ "area": "Balgowlah, Northern Beaches, Sydney",
+ "address": "23/2 Paton Pl, Balgowlah NSW 2093 (serves the Northern Beaches and nearby North Shore)",
+ "hours": {
+  "sun": null,
+  "mon": [
+   "09:00",
+   "17:00"
+  ],
+  "tue": [
+   "09:00",
+   "17:00"
+  ],
+  "wed": [
+   "09:00",
+   "17:00"
+  ],
+  "thu": [
+   "09:00",
+   "17:00"
+  ],
+  "fri": [
+   "09:00",
+   "17:00"
+  ],
+  "sat": null
+ },
+ "hours_text": "Office Mon–Fri 9 am–5 pm. Closed weekends.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Technician 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Technician 2",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "visit",
+  "nouns": "visits",
+  "book": "Book a visit"
+ },
+ "categories": [
+  {
+   "id": "install",
+   "name": "Installation & Quotes"
+  },
+  {
+   "id": "service",
+   "name": "Service & Repairs"
+  }
+ ],
+ "services": [
+  {
+   "id": "quote-visit",
+   "category": "install",
+   "skill": "all",
+   "name": "Installation quote visit (split or ducted)",
+   "minutes": 60,
+   "price": null,
+   "est": true,
+   "price_note": "Quote on request; no published price"
+  },
+  {
+   "id": "split-install",
+   "category": "install",
+   "skill": "all",
+   "name": "Split system installation",
+   "minutes": 240,
+   "price": null,
+   "est": true,
+   "price_note": "Priced on a quote after the team sees the job"
+  },
+  {
+   "id": "ducted-install",
+   "category": "install",
+   "skill": "all",
+   "name": "Ducted reverse-cycle air conditioning installation",
+   "minutes": 480,
+   "price": null,
+   "est": true,
+   "price_note": "Priced on a quote after the team sees the job"
+  },
+  {
+   "id": "ducted-gas-heating",
+   "category": "install",
+   "skill": "all",
+   "name": "Ducted gas heating installation",
+   "minutes": 480,
+   "price": null,
+   "est": true,
+   "price_note": "Priced on a quote after the team sees the job"
+  },
+  {
+   "id": "aircon-service",
+   "category": "service",
+   "skill": "all",
+   "name": "Air conditioner service (split or ducted)",
+   "minutes": 90,
+   "price": null,
+   "est": true,
+   "price_note": "Price not published; ask the team"
+  },
+  {
+   "id": "breakdown-repair",
+   "category": "service",
+   "skill": "all",
+   "name": "Breakdown / repair visit",
+   "minutes": 90,
+   "price": null,
+   "est": true,
+   "price_note": "Quote after diagnosis"
+  },
+  {
+   "id": "warranty-repair",
+   "category": "service",
+   "skill": "all",
+   "name": "Warranty service & repair (Daikin, ActronAir, Brivis)",
+   "minutes": 90,
+   "price": null,
+   "est": true,
+   "price_note": "Depends on the warranty; the team will confirm"
+  },
+  {
+   "id": "annual-contract",
+   "category": "service",
+   "skill": "all",
+   "name": "Annual maintenance contract",
+   "minutes": 60,
+   "price": null,
+   "est": true,
+   "price_note": "Priced per system; ask the team"
+  }
+ ],
+ "prices_source": "No prices are published. Services, brands and areas from northernbeachesair.com.au pages as indexed by search engines (the site now shows 'Site not found'); address and office hours from the Wheree directory listing. Checked 18 Dec 2026.",
+ "notes_for_ai": [
+  "Family-owned, based in Balgowlah, operating since 1987.",
+  "Areas covered: the Northern Beaches and nearby North Shore suburbs, from Palm Beach through Manly to Mosman, Chatswood and North Sydney.",
+  "Work covers split systems, ducted reverse-cycle air conditioning and ducted gas heating: installation, repairs and maintenance, for homes and businesses.",
+  "Authorised service agent for Daikin, ActronAir and Brivis; the ducted range includes Daikin, Actron and Toshiba.",
+  "Emergency breakdown help is offered, and an annual service contract is available after a new installation.",
+  "No prices are published: every installation and repair is quoted. Job lengths in this demo are estimates.",
+  "Phone: (02) 9948 9599."
+ ],
+ "try": {
+  "en": [
+   "How much to install a ducted system in a 4-bedroom house?",
+   "My split system stopped cooling, can someone come out this week?",
+   "Do you cover Mosman?",
+   "Are you a Daikin service agent?"
+  ]
+ },
+ "source_urls": [
+  "https://northernbeachesair.com.au/services/",
+  "https://northernbeachesair.com.au/about-us/",
+  "https://northernbeachesair.com.au/products-2/ducted-air-conditioning/",
+  "https://www.northernbeachesair.com.au/service-area",
+  "https://northern-beaches-air-conditioning.wheree.com/",
+  "https://nearme.com.au/air-conditioning/nsw/sydney/northern-beaches/balgowlah-2093"
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "Europe/London",
+ "currency": "GBP",
+ "name": "London Drains Direct",
+ "kind": "24/7 drainage company",
+ "area": "Iver, West London and the Home Counties",
+ "address": "Unit 9, Dutton Farm, Bangors Road South, Iver SL0 0AY (covers West London and the Home Counties)",
+ "hours": {
+  "sun": [
+   "07:00",
+   "22:00"
+  ],
+  "mon": [
+   "07:00",
+   "22:00"
+  ],
+  "tue": [
+   "07:00",
+   "22:00"
+  ],
+  "wed": [
+   "07:00",
+   "22:00"
+  ],
+  "thu": [
+   "07:00",
+   "22:00"
+  ],
+  "fri": [
+   "07:00",
+   "22:00"
+  ],
+  "sat": [
+   "07:00",
+   "22:00"
+  ]
+ },
+ "hours_text": "24/7, 365 days a year, including 24-hour emergency drain unblocking.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Engineer 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Engineer 2",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "job",
+  "nouns": "jobs",
+  "book": "Book a job"
+ },
+ "categories": [
+  {
+   "id": "unblocking",
+   "name": "Drain unblocking"
+  },
+  {
+   "id": "cctv",
+   "name": "CCTV surveys"
+  },
+  {
+   "id": "repairs",
+   "name": "Repairs & maintenance"
+  }
+ ],
+ "services": [
+  {
+   "id": "manual-clearance",
+   "category": "unblocking",
+   "skill": "all",
+   "name": "Manual drain clearance (rods or plungers)",
+   "minutes": 60,
+   "est": true,
+   "price": 70,
+   "from": true,
+   "price_note": "From £70 + VAT; standard accessible domestic blockage"
+  },
+  {
+   "id": "machinery-clearance",
+   "category": "unblocking",
+   "skill": "all",
+   "name": "Machinery drain clearance (high-pressure jetting or rotary)",
+   "minutes": 90,
+   "est": true,
+   "price": 140,
+   "from": true,
+   "price_note": "From £140 + VAT; includes free 30-day guarantee for healthy systems and free CCTV check where possible"
+  },
+  {
+   "id": "blocked-toilet",
+   "category": "unblocking",
+   "skill": "all",
+   "name": "Blocked toilet",
+   "minutes": 60,
+   "est": true,
+   "price": 70,
+   "from": true,
+   "price_note": "Drain clearance from £70 + VAT; toilet removal not included"
+  },
+  {
+   "id": "blocked-sink",
+   "category": "unblocking",
+   "skill": "all",
+   "name": "Blocked sink",
+   "minutes": 60,
+   "est": true,
+   "price": 70,
+   "from": true,
+   "price_note": "Drain clearance from £70 + VAT"
+  },
+  {
+   "id": "blocked-bath",
+   "category": "unblocking",
+   "skill": "all",
+   "name": "Blocked bath",
+   "minutes": 60,
+   "est": true,
+   "price": 70,
+   "from": true,
+   "price_note": "Drain clearance from £70 + VAT"
+  },
+  {
+   "id": "basic-cctv",
+   "category": "cctv",
+   "skill": "all",
+   "name": "Basic CCTV inspection (email report, 1 manhole)",
+   "minutes": 60,
+   "est": true,
+   "price": 160,
+   "from": true,
+   "price_note": "From £160 + VAT"
+  },
+  {
+   "id": "detailed-cctv",
+   "category": "cctv",
+   "skill": "all",
+   "name": "Detailed CCTV inspection (full PDF report, 1 manhole)",
+   "minutes": 90,
+   "est": true,
+   "price": 225,
+   "from": true,
+   "price_note": "From £225 + VAT; each extra manhole £75 + VAT"
+  },
+  {
+   "id": "pest-control",
+   "category": "repairs",
+   "skill": "all",
+   "name": "Drainage pest control (rat gates / non-return valves)",
+   "minutes": 60,
+   "est": true,
+   "price": null,
+   "price_note": "Free, no-obligation quote"
+  },
+  {
+   "id": "drain-repairs",
+   "category": "repairs",
+   "skill": "all",
+   "name": "Drainage repairs & installation",
+   "minutes": 60,
+   "est": true,
+   "price": null,
+   "price_note": "Free, no-obligation quote"
+  },
+  {
+   "id": "maintenance-contract",
+   "category": "repairs",
+   "skill": "all",
+   "name": "Drainage maintenance contract",
+   "minutes": 45,
+   "est": true,
+   "price": null,
+   "price_note": "Free, no-obligation quote"
+  }
+ ],
+ "prices_source": "londondrainsdirect.com price list page, checked 18 Dec 2026. All prices are 'from' and exclude VAT.",
+ "notes_for_ai": [
+  "Open 24/7, 365 days a year, with 24-hour emergency drain unblocking. They say they reach 95% of customers within 2 hours.",
+  "Areas covered, London: Acton, Ealing, Feltham, Greenford, Harrow, Hayes, Hillingdon, Hounslow, Kingston upon Thames, Northolt, Pinner, Ruislip, Teddington, Twickenham, Uxbridge, West Drayton, Wembley. Home Counties: Ascot, Beaconsfield, Chalfont St. Peter, Egham, Gerrards Cross, Harefield, Iver, Langley, Marlow, Rickmansworth, Slough, Staines, Stanwell, Sunbury, Windsor.",
+  "Fixed prices on many services, no call-out charges, free no-obligation quotes and a clear upfront price with no hidden fees.",
+  "Every machinery clearance includes a free CCTV 'look and see' where possible, and a free 30-day guarantee for healthy drainage systems.",
+  "Prices assume a standard, accessible domestic blockage; pipework cutting or toilet removal is extra. All prices are plus VAT.",
+  "Member of the National Association of Drainage Contractors (NADC). Rated Excellent on Google (258 reviews).",
+  "Phone: 020 7118 0999 (24/7). Payment methods are not published; offer to pass that question to the team.",
+  "The demo calendar offers planned visits 7 am-10 pm; emergencies are handled 24/7, so for an urgent problem at any hour, alert the team with hand_off_to_human."
+ ],
+ "try": {
+  "en": [
+   "How much to unblock a drain?",
+   "Do you cover Uxbridge?",
+   "My toilet's overflowing, can someone come now?",
+   "Can I speak to someone?"
+  ]
+ },
+ "source_urls": [
+  "https://londondrainsdirect.com/",
+  "https://londondrainsdirect.com/price-list/",
+  "https://londondrainsdirect.com/contact/"
+ ]
+}

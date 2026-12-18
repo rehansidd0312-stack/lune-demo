@@ -2,7 +2,7 @@
 // the live AI front desk on the right. Chat code adapted from app.js.
 
 const $ = (s, el = document) => el.querySelector(s);
-const TZ = "Asia/Qatar";
+let TZ = "Asia/Qatar";
 const SLUG = location.pathname.split("/")[2];
 const api = (p) => `${p}${p.includes("?") ? "&" : "?"}b=${encodeURIComponent(SLUG)}`;
 const AR_RE = /[؀-ۿ]/;
@@ -12,14 +12,14 @@ const T = {
     band: (s) => `PRIVATE DEMO · Made by NOVARYX to show ${s.name} what an AI front desk could look like. Not run by or affiliated with ${s.name}. Prices are from public listings and may be out of date; bookings go to a demo calendar.`,
     kicker: "Private demo · AI front desk",
     introH: "Your front desk, <em>awake</em> at 1 am.",
-    intro: (s) => `This assistant knows only ${s.name}'s public prices and hours. It answers in English or Arabic, shows the price list, books a time and hands over to your team when a client wants a person.`,
+    intro: (s) => `This assistant knows only ${s.name}'s public prices and hours. It answers ${s.lang === "en" ? "questions" : "in English or Arabic"}, shows the price list, books a time and hands over to your team when a customer wants a person.`,
     tries: ["How much is a Moroccan bath?", "Are you open tonight?", "بكم المساج؟", "Can I talk to someone?"],
     menuH: "Prices used by the assistant", hoursH: "Hours",
-    src: (s) => `Source: ${s.prices_source || "public listings"}. Prices in QAR. If anything is wrong, it is fixed in minutes.`,
+    src: (s) => `Source: ${(s.prices_source || "public listings").replace(/\.+$/, "")}. Prices in ${s.currency || "QAR"}. If anything is wrong, it is fixed in minutes.`,
     desk: (s) => `${s.name} front desk`, deskSub: "AI receptionist · demo", credit: "Receptionist by NOVARYX",
     placeholder: "Ask about prices, times or bookings…",
-    hello: (s) => `Hi, welcome to ${s.name}. Ask me about prices, opening hours or a booking, in English or Arabic.`,
-    sugg: ["See the prices", "Book a treatment", "مرحبا، ما هي الأسعار؟"],
+    hello: (s) => `Hi, welcome to ${s.name}. Ask me about prices, opening hours or a booking${s.lang === "en" ? "" : ", in English or Arabic"}.`,
+    sugg: (s) => s.lang === "en" ? ["See the prices", s.copy?.book || "Book an appointment", "Can I talk to someone?"] : ["See the prices", "Book a treatment", "مرحبا، ما هي الأسعار؟"],
     checking: "Checking the calendar", booking: "Booking it", thinking: "Typing",
     handoffNote: "The team would be alerted here. (Demo: no one will actually reply.)",
     errBusy: "The desk is busy for a moment. Try again in a few seconds.",
@@ -56,6 +56,16 @@ const t = (k) => T[lang][k] ?? T.en[k];
 const tf = (k) => { const v = t(k); return typeof v === "function" ? v(salon) : v; };
 const log = () => $("#log");
 const priceText = (sv, ar) => `${sv.from ? (ar ? "من " : "from ") : ""}${sv.price}`;
+const CUR_LOCALE = { GBP: "en-GB", USD: "en-US", CAD: "en-CA", AUD: "en-AU" };
+// Price with its currency: "95 QAR" for Doha demos, "£95" / "from $120" elsewhere, or the price note when unpublished.
+function money(sv, ar) {
+  if (sv.price == null) return sv.price_note || (ar ? "حسب التقييم" : "Quote");
+  const cur = salon.currency || "QAR";
+  if (cur === "QAR") return `${priceText(sv, ar)} QAR`;
+  const n = new Intl.NumberFormat(CUR_LOCALE[cur] || "en-GB", { style: "currency", currency: cur, maximumFractionDigits: sv.price % 1 ? 2 : 0 }).format(sv.price);
+  return `${sv.from ? "from " : ""}${n}`;
+}
+const noun = () => salon.copy?.noun || "treatment";
 
 function dohaParts(d = new Date()) {
   const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit", weekday: "short", hourCycle: "h23", hour: "2-digit" }).formatToParts(d).map((x) => [x.type, x.value]));
@@ -84,6 +94,7 @@ function renderPage() {
   $("#initial").textContent = salon.name.trim()[0];
   $("#msg").placeholder = tf("placeholder");
   $("#foot").textContent = tf("foot");
+  $("#lang").hidden = salon.lang === "en";
   $("#lang").textContent = ar ? "English" : "عربي";
   $("#lang").lang = ar ? "en" : "ar";
   document.title = `${salon.name} · private demo by NOVARYX`;
@@ -111,7 +122,7 @@ function renderPage() {
       r.className = "d-row";
       r.innerHTML = `<span class="n"></span><span class="lead" aria-hidden="true"></span><span class="p"></span>`;
       r.querySelector(".n").textContent = ar ? sv.name_ar || sv.name : sv.name;
-      r.querySelector(".p").textContent = `${priceText(sv, ar)} QAR`;
+      r.querySelector(".p").textContent = money(sv, ar);
       menu.appendChild(r);
     }
   }
@@ -152,7 +163,7 @@ function bookedCard(b, ar) {
   el.querySelector("small").textContent = `${ar ? "تم الحجز" : "Booked"} · ${b.id} · DEMO`;
   el.querySelector("strong").textContent = ar ? b.service_ar || b.service : b.service;
   const day = new Intl.DateTimeFormat(ar ? "ar-QA" : "en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(`${b.date}T12:00:00Z`));
-  el.querySelector("span").textContent = `${day} · ${fmt(b.time, ar)} · ${b.staff} · ${b.from ? (ar ? "من " : "from ") : ""}${b.price} QAR`;
+  el.querySelector("span").textContent = `${day} · ${fmt(b.time, ar)} · ${b.staff} · ${money({ price: b.price, from: b.from, price_note: salon.services.find((x) => x.id === b.serviceId)?.price_note }, ar)}`;
   log().appendChild(el);
   log().scrollTop = log().scrollHeight;
 }
@@ -160,7 +171,7 @@ function renderSuggest() {
   const box = $("#suggest");
   box.innerHTML = "";
   if (history.length > 2 || $(".book-card:not(.done)")) return;
-  for (const s of t("sugg")) {
+  for (const s of tf("sugg")) {
     const b = document.createElement("button");
     b.type = "button"; b.textContent = s;
     b.addEventListener("click", () => send(s));
@@ -184,7 +195,7 @@ function chatMenu(category, ar) {
       b.className = "cm-row" + (ar ? " ar" : "");
       b.innerHTML = `<span class="n"></span><span class="lead" aria-hidden="true"></span><span class="p"></span>`;
       b.querySelector(".n").textContent = ar ? sv.name_ar || sv.name : sv.name;
-      b.querySelector(".p").textContent = priceText(sv, ar);
+      b.querySelector(".p").textContent = salon.currency && salon.currency !== "QAR" ? money(sv, ar) : priceText(sv, ar);
       b.addEventListener("click", () => {
         if (busy) return;
         const msg = ar ? `أريد حجز ${sv.name_ar || sv.name}` : `I'd like to book ${sv.name}`;
@@ -196,7 +207,7 @@ function chatMenu(category, ar) {
     }
   }
   const foot = document.createElement("small");
-  foot.textContent = ar ? "الأسعار بالريال القطري · اضغطي على خدمة للحجز" : "Prices in QAR · tap a treatment to book";
+  foot.textContent = ar ? "الأسعار بالريال القطري · اضغطي على خدمة للحجز" : `Prices in ${salon.currency || "QAR"} · tap a ${noun()} to book`;
   el.appendChild(foot);
   log().appendChild(el);
   log().scrollTop = log().scrollHeight;
@@ -232,7 +243,7 @@ function bookingCard(serviceId, ar) {
   const id = "bc-" + Math.random().toString(36).slice(2, 7);
   el.querySelector("small").textContent = `${L.book} · DEMO`;
   el.querySelector("strong").textContent = ar ? sv.name_ar || sv.name : sv.name;
-  el.querySelector(".meta").textContent = `${sv.est ? "" : `${sv.minutes} ${L.min} · `}${priceText(sv, ar)} QAR`;
+  el.querySelector(".meta").textContent = `${sv.est ? "" : `${sv.minutes} ${L.min} · `}${money(sv, ar)}`;
   el.querySelector(".bc-l1").textContent = L.day;
   el.querySelector(".bc-l2").textContent = L.time;
   el.querySelector(".bc-l3").textContent = L.name;
@@ -401,8 +412,8 @@ async function scripted(text, first) {
   const low = text.toLowerCase();
   const svc = salon.services.find((s) => low.includes(s.name.toLowerCase().split(/[,(]/)[0].trim()) || (s.name_ar && text.includes(s.name_ar)));
   let out;
-  if (svc) out = ar ? `${svc.name_ar || svc.name}: ${priceText(svc, true)} ريال.` : `${svc.name} is ${priceText(svc, false)} QAR.`;
-  else { chatMenu(null, ar); out = ar ? "هذه قائمة الأسعار. اضغطي على خدمة للحجز." : "Here's the price list. Tap a treatment to book."; }
+  if (svc) out = ar ? `${svc.name_ar || svc.name}: ${priceText(svc, true)} ريال.` : `${svc.name}: ${money(svc, false)}.`;
+  else { chatMenu(null, ar); out = ar ? "هذه قائمة الأسعار. اضغطي على خدمة للحجز." : `Here's the price list. Tap a ${noun()} to book.`; }
   bubble("ai", out);
   history.push({ role: "assistant", content: out });
 }
@@ -411,6 +422,7 @@ async function start() {
   const res = await fetch(`/d/${encodeURIComponent(SLUG)}/salon.json`);
   if (!res.ok) { document.body.textContent = "Demo not found."; return; }
   salon = await res.json();
+  if (salon.timezone) TZ = salon.timezone;
   $("#lang").addEventListener("click", () => { lang = lang === "ar" ? "en" : "ar"; renderPage(); });
   $("#composer").addEventListener("submit", (e) => { e.preventDefault(); const v = $("#msg").value; $("#msg").value = ""; send(v); });
   renderPage();

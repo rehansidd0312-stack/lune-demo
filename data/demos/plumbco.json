@@ -1,0 +1,61 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "Europe/London",
+ "currency": "GBP",
+ "name": "Plumbco Heating",
+ "kind": "heating, boiler and air conditioning company",
+ "area": "St George, Bristol",
+ "address": "220 Kingsway, St George, Bristol BS5 8NS",
+ "hours": { "sun": null, "mon": ["09:00","17:00"], "tue": ["09:00","17:00"], "wed": ["09:00","17:00"], "thu": ["09:00","17:00"], "fri": ["09:00","17:00"], "sat": null },
+ "hours_text": "Office and showroom Mon–Fri 9 am–5 pm (no appointment needed for the showroom). Emergency boiler call-outs available.",
+ "staff": [
+  { "id": "t1", "name": "Engineer 1", "skills": ["all"] },
+  { "id": "t2", "name": "Engineer 2", "skills": ["all"] }
+ ],
+ "copy": { "noun": "visit", "nouns": "visits", "book": "Book a visit" },
+ "categories": [
+  { "id": "servicing", "name": "Servicing" },
+  { "id": "repairs", "name": "Repairs" },
+  { "id": "installs", "name": "New boilers & air con" },
+  { "id": "plans", "name": "Comfort Club care plans" }
+ ],
+ "services": [
+  { "id": "gas-boiler-service", "category": "servicing", "skill": "all", "name": "Gas or LPG boiler service", "minutes": 60, "price": 96 },
+  { "id": "oil-boiler-service", "category": "servicing", "skill": "all", "name": "Oil boiler service", "minutes": 60, "price": 162, "price_note": "New oil nozzle +£12, new oil hose +£30 if needed" },
+  { "id": "back-boiler-service", "category": "servicing", "skill": "all", "name": "Back boiler service", "minutes": 60, "price": 162 },
+  { "id": "gas-fire-service", "category": "servicing", "skill": "all", "name": "Gas fire service (with a boiler service)", "minutes": 30, "est": true, "price": 60, "price_note": "£60 when booked with a boiler service" },
+  { "id": "aircon-service", "category": "servicing", "skill": "all", "name": "Air conditioning service (1 indoor + 1 outdoor unit)", "minutes": 60, "est": true, "price": 125, "price_note": "Each extra indoor unit +£45" },
+  { "id": "co-alarm", "category": "servicing", "skill": "all", "name": "Carbon monoxide alarm", "minutes": 15, "est": true, "price": 42 },
+  { "id": "unvented-check", "category": "servicing", "skill": "all", "name": "Unvented cylinder check", "minutes": 30, "est": true, "price": 42 },
+  { "id": "boiler-repair", "category": "repairs", "skill": "all", "name": "Boiler repair / breakdown (first hour)", "minutes": 60, "price": 114, "price_note": "Then £28.80 per extra 15 minutes; parts extra" },
+  { "id": "powerflush", "category": "repairs", "skill": "all", "name": "Powerflush", "minutes": 480, "price": null, "price_note": "Fixed-price quote after a free survey" },
+  { "id": "new-gas-boiler", "category": "installs", "skill": "all", "name": "New gas boiler quote (Worcester Bosch)", "minutes": 45, "est": true, "price": null, "price_note": "Free, no-obligation quote" },
+  { "id": "new-oil-boiler", "category": "installs", "skill": "all", "name": "New oil boiler quote", "minutes": 45, "est": true, "price": null, "price_note": "Free, no-obligation quote" },
+  { "id": "aircon-install", "category": "installs", "skill": "all", "name": "Air conditioning installation estimate", "minutes": 45, "est": true, "price": null, "price_note": "Free, no-obligation quote" },
+  { "id": "comfort-service", "category": "plans", "skill": "all", "name": "Comfort Service plan (annual service, per month)", "minutes": 60, "est": true, "price": 8, "price_note": "£8.00 a month (rises to £8.25 from 1 Jan 2027); no repairs, member rate" },
+  { "id": "comfort-boiler", "category": "plans", "skill": "all", "name": "Comfort Boiler plan (service + boiler repairs, per month)", "minutes": 60, "est": true, "price": 19.99 },
+  { "id": "comfort-complete", "category": "plans", "skill": "all", "name": "Comfort Complete plan (service + boiler and heating repairs, per month)", "minutes": 60, "est": true, "price": 24.99 },
+  { "id": "landlord-service", "category": "plans", "skill": "all", "name": "Landlord Service plan (service + CP12, per month)", "minutes": 60, "est": true, "price": 11.99, "price_note": "Per property; no repairs" },
+  { "id": "landlord-complete", "category": "plans", "skill": "all", "name": "Landlord Complete plan (service + CP12 + repairs, per month)", "minutes": 60, "est": true, "price": 29.99, "price_note": "Per property" }
+ ],
+ "prices_source": "plumbcoheating.co.uk boiler servicing, boiler repair and care plan pages, checked 18 Dec 2026. All prices include VAT.",
+ "notes_for_ai": [
+  "Gas Safe registered, OFTEC registered (oil), F-Gas registered (air con), fully insured.",
+  "Worcester Bosch Accredited installer: up to a 12-year guarantee on new Worcester Bosch boilers.",
+  "Areas covered: Bristol (e.g. Clifton, Bedminster, Southville, Knowle, St George), Bath (e.g. city centre, Widcombe, Larkhall, Twerton) and surrounding areas (e.g. Bradley Stoke, Keynsham, Nailsea, Portishead, Yate).",
+  "A boiler service usually takes 40 to 60 minutes. A powerflush takes around 8 hours.",
+  "Emergency/urgent boiler call-outs are offered and breakdowns are treated as a priority; no response time or out-of-hours times are published. Repairs are charged at £114 for the first hour, then £28.80 per 15 minutes, plus parts.",
+  "Payment online via the 'Make a Payment' page or in person at the showroom. Finance on new boilers and air con through Novuna (subject to status).",
+  "Other care plans: Comfort New Boiler £19.99, Comfort Oil Service £14.50, Comfort Oil Heating £26.50, Landlord Boiler £24.99, Landlord New Boiler £24.99, Landlord Oil Service £14.50, Landlord Oil Heating £26.50, Comfort Cooling £10.42 (per month)."
+ ],
+ "try": { "en": [ "How much is a boiler service?", "Do you cover Keynsham?", "My boiler's broken, can someone come out today?", "What does the Comfort Club cost?" ] },
+ "source_urls": [
+  "https://plumbcoheating.co.uk/",
+  "https://plumbcoheating.co.uk/boiler-servicing-bristol/",
+  "https://plumbcoheating.co.uk/boiler-repair-bristol/",
+  "https://plumbcoheating.co.uk/boiler-care-plans-bristol/",
+  "https://plumbcoheating.co.uk/powerflushing-bristol/",
+  "https://plumbcoheating.co.uk/contact-us/"
+ ]
+}

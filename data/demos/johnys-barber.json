@@ -1,0 +1,214 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "America/Toronto",
+ "currency": "CAD",
+ "name": "Johny's Barber Shop",
+ "kind": "barbershop",
+ "area": "Kerr Village, Oakville",
+ "address": "140 Kerr St, Oakville, ON L6K 3A7",
+ "hours": {
+  "sun": [
+   "10:00",
+   "17:00"
+  ],
+  "mon": [
+   "09:00",
+   "19:00"
+  ],
+  "tue": [
+   "09:00",
+   "19:00"
+  ],
+  "wed": [
+   "09:00",
+   "19:00"
+  ],
+  "thu": [
+   "09:00",
+   "19:00"
+  ],
+  "fri": [
+   "09:00",
+   "19:00"
+  ],
+  "sat": [
+   "09:00",
+   "18:00"
+  ]
+ },
+ "hours_text": "Mon–Fri 9 am–7 pm, Sat 9 am–6 pm, Sun 10 am–5 pm.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Barber 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Barber 2",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "Barber 3",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "cut",
+  "nouns": "cuts",
+  "book": "Book a cut"
+ },
+ "categories": [
+  {
+   "id": "cuts",
+   "name": "Haircuts"
+  },
+  {
+   "id": "shaves",
+   "name": "Shaves & Beard"
+  },
+  {
+   "id": "extras",
+   "name": "Colour, Waxing & Extras"
+  }
+ ],
+ "services": [
+  {
+   "id": "mens-cut",
+   "category": "cuts",
+   "skill": "all",
+   "name": "Men's Hair Cut",
+   "minutes": 30,
+   "price": 35,
+   "est": true
+  },
+  {
+   "id": "kids-cut",
+   "category": "cuts",
+   "skill": "all",
+   "name": "Children Under 13",
+   "minutes": 30,
+   "price": 30,
+   "est": true
+  },
+  {
+   "id": "senior-cut",
+   "category": "cuts",
+   "skill": "all",
+   "name": "Senior Hair Cut",
+   "minutes": 30,
+   "price": 30,
+   "est": true
+  },
+  {
+   "id": "head-shave",
+   "category": "shaves",
+   "skill": "all",
+   "name": "Head Shave",
+   "minutes": 30,
+   "price": 40,
+   "est": true
+  },
+  {
+   "id": "beard-trim",
+   "category": "shaves",
+   "skill": "all",
+   "name": "Beard Trim",
+   "minutes": 15,
+   "price": 20,
+   "est": true
+  },
+  {
+   "id": "hot-towel-shave",
+   "category": "shaves",
+   "skill": "all",
+   "name": "Hot Towel Shave",
+   "minutes": 30,
+   "price": 30,
+   "est": true
+  },
+  {
+   "id": "shampoo-wash",
+   "category": "extras",
+   "skill": "all",
+   "name": "Shampoo & Wash",
+   "minutes": 10,
+   "price": 5,
+   "est": true
+  },
+  {
+   "id": "ears-nose",
+   "category": "extras",
+   "skill": "all",
+   "name": "Ears & Nose",
+   "minutes": 10,
+   "price": 20,
+   "est": true
+  },
+  {
+   "id": "cheeks-waxing",
+   "category": "extras",
+   "skill": "all",
+   "name": "Cheeks Waxing",
+   "minutes": 10,
+   "price": 10,
+   "est": true
+  },
+  {
+   "id": "full-face-waxing",
+   "category": "extras",
+   "skill": "all",
+   "name": "Full Face Waxing",
+   "minutes": 20,
+   "price": 25,
+   "est": true
+  },
+  {
+   "id": "colour",
+   "category": "extras",
+   "skill": "all",
+   "name": "Colour",
+   "minutes": 45,
+   "price": 45,
+   "est": true
+  },
+  {
+   "id": "hi-light",
+   "category": "extras",
+   "skill": "all",
+   "name": "Hi Light",
+   "minutes": 60,
+   "price": 40,
+   "from": true,
+   "est": true
+  }
+ ],
+ "prices_source": "johnysbarbershop.com price list, checked 18 Dec 2026",
+ "notes_for_ai": [
+  "Walk-ins are always welcome, but booking in advance is highly recommended to get your preferred barber and time.",
+  "Appointments depend on each barber's availability and area of expertise.",
+  "Please arrive 10 minutes early; there's a complimentary beverage while you wait.",
+  "Cut times are not published; slot lengths in this demo are estimates.",
+  "Phone: (905) 845-5014. Instagram: @johnysbarbershop."
+ ],
+ "try": {
+  "en": [
+   "How much is a men's cut?",
+   "Can I just walk in on Saturday?",
+   "Do you do hot towel shaves?",
+   "Can I book a cut for my son after school tomorrow?"
+  ]
+ },
+ "source_urls": [
+  "https://johnysbarbershop.com/",
+  "https://visitoakville.com/partner/johnys-barber-shop"
+ ]
+}

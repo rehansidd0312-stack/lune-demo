@@ -1,0 +1,144 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "Australia/Melbourne",
+ "currency": "AUD",
+ "name": "Craftsmen Barbershop",
+ "kind": "barbershop",
+ "area": "Victoria Gardens, Richmond, Melbourne",
+ "address": "Shop 035/620 Victoria St, Richmond VIC 3121 (inside Victoria Gardens Shopping Centre)",
+ "hours": {
+  "sun": [
+   "09:00",
+   "17:00"
+  ],
+  "mon": [
+   "09:00",
+   "17:30"
+  ],
+  "tue": [
+   "09:00",
+   "17:30"
+  ],
+  "wed": [
+   "09:00",
+   "17:30"
+  ],
+  "thu": [
+   "09:00",
+   "21:00"
+  ],
+  "fri": [
+   "09:00",
+   "21:00"
+  ],
+  "sat": [
+   "09:00",
+   "17:00"
+  ]
+ },
+ "hours_text": "Mon–Wed 9 am–5:30 pm, Thu–Fri 9 am–9 pm, Sat–Sun 9 am–5 pm.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Barber 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Barber 2",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "Barber 3",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "cut",
+  "nouns": "cuts",
+  "book": "Book a cut"
+ },
+ "categories": [
+  {
+   "id": "cuts",
+   "name": "Haircuts"
+  },
+  {
+   "id": "shaves",
+   "name": "Shaves & Beard"
+  }
+ ],
+ "services": [
+  {
+   "id": "mens-haircut",
+   "category": "cuts",
+   "skill": "all",
+   "name": "Men's Haircut",
+   "minutes": 30,
+   "price": null,
+   "est": true,
+   "price_note": "Price not published online; call the shop to confirm"
+  },
+  {
+   "id": "head-shave",
+   "category": "cuts",
+   "skill": "all",
+   "name": "Head Shave",
+   "minutes": 30,
+   "price": null,
+   "est": true,
+   "price_note": "Price not published online; call the shop to confirm"
+  },
+  {
+   "id": "beard-trim",
+   "category": "shaves",
+   "skill": "all",
+   "name": "Beard Trim",
+   "minutes": 20,
+   "price": null,
+   "est": true,
+   "price_note": "Price not published online; call the shop to confirm"
+  },
+  {
+   "id": "hot-towel-shave",
+   "category": "shaves",
+   "skill": "all",
+   "name": "Hot Towel Shave",
+   "minutes": 30,
+   "price": null,
+   "est": true,
+   "price_note": "Price not published online; call the shop to confirm"
+  }
+ ],
+ "prices_source": "No price list is published for the Richmond shop (its website craftsmenbarbershops.com.au no longer loads). Services and hours from the shop's Fresha listing; checked 18 Dec 2026.",
+ "notes_for_ai": [
+  "Craftsmen aims to give the traditional barber service with an experience for the modern gentleman.",
+  "The Richmond shop is inside Victoria Gardens Shopping Centre, 620 Victoria St. Real bookings are by phone: 0452 448 040.",
+  "Sister shops: Craftsmen Barbershop Yarra Bend (4/21 Mills Blvd, Alphington, (03) 9969 7425), Botanic Ridge (Shop 3A/10 Hummingbird Dr, open seven days with extended Friday hours) and Ramlegh Springs. This demo books the Richmond shop only.",
+  "Public holiday hours can differ (Victoria Gardens lists Christmas Day as closed).",
+  "Prices are not published online, so offer to pass price questions to the team. Cut lengths in this demo are estimates."
+ ],
+ "try": {
+  "en": [
+   "How much is a haircut and beard trim?",
+   "Are you open late on Thursday?",
+   "Can I book a hot towel shave Saturday morning?",
+   "Do you have a shop near Alphington?"
+  ]
+ },
+ "source_urls": [
+  "https://www.fresha.com/lvp/craftsmen-barbershop-victoria-street-richmond-eXPbMK",
+  "https://www.vicgardenssc.com.au/stores/craftsman-barber",
+  "https://www.findme.hair/salon/craftsmen-barbershop-richmond",
+  "https://barber.style/barber-near-me/alphington/craftsmen-barbershop-yarra-bend/",
+  "https://barber.style/barber-near-me/botanic-ridge/craftsmen-barbershop-botanic-ridge/"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "Europe/London",
+ "currency": "GBP",
+ "name": "South London Heating",
+ "kind": "heating, boiler and gas engineering company",
+ "area": "Penge, South London",
+ "address": "67 High St, Penge, London SE20 7HW",
+ "hours": { "sun": null, "mon": ["08:00","18:00"], "tue": ["08:00","18:00"], "wed": ["08:00","18:00"], "thu": ["08:00","18:00"], "fri": ["08:00","18:00"], "sat": ["08:00","13:00"] },
+ "hours_text": "Mon–Fri 8 am–6 pm, Sat 8 am–1 pm. Closed Sunday.",
+ "staff": [
+  { "id": "t1", "name": "Engineer 1", "skills": ["all"] },
+  { "id": "t2", "name": "Engineer 2", "skills": ["all"] }
+ ],
+ "copy": { "noun": "visit", "nouns": "visits", "book": "Book a visit" },
+ "categories": [
+  { "id": "boilers", "name": "Boilers" },
+  { "id": "safety", "name": "Gas safety" },
+  { "id": "heating", "name": "Heating & hot water" },
+  { "id": "renewables", "name": "Heat pumps & air con" }
+ ],
+ "services": [
+  { "id": "boiler-service", "category": "boilers", "skill": "all", "name": "Annual boiler service", "minutes": 60, "est": true, "price": null, "price_note": "Price on request" },
+  { "id": "boiler-repair", "category": "boilers", "skill": "all", "name": "Boiler repair visit", "minutes": 60, "est": true, "price": null, "price_note": "Quote after diagnosis" },
+  { "id": "boiler-quote", "category": "boilers", "skill": "all", "name": "New boiler quote (home visit)", "minutes": 45, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "video-quote", "category": "boilers", "skill": "all", "name": "New boiler video quote", "minutes": 20, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "electric-boiler", "category": "boilers", "skill": "all", "name": "Electric boiler installation", "minutes": 60, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "gas-safety-cert", "category": "safety", "skill": "all", "name": "Gas safety certificate (landlord CP12)", "minutes": 60, "est": true, "price": null, "price_note": "Special rate when booked with a boiler service; price on request" },
+  { "id": "central-heating-advice", "category": "heating", "skill": "all", "name": "Central heating systems advice", "minutes": 45, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "powerflush", "category": "heating", "skill": "all", "name": "Powerflush", "minutes": 360, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "underfloor-heating", "category": "heating", "skill": "all", "name": "Underfloor heating survey", "minutes": 60, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "unvented-cylinder", "category": "heating", "skill": "all", "name": "Unvented cylinder / Megaflo", "minutes": 60, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "smart-controls", "category": "heating", "skill": "all", "name": "Smart heating controls", "minutes": 60, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "heat-pump", "category": "renewables", "skill": "all", "name": "Air source heat pump survey", "minutes": 60, "est": true, "price": null, "price_note": "Free quote" },
+  { "id": "air-con", "category": "renewables", "skill": "all", "name": "Air conditioning", "minutes": 60, "est": true, "price": null, "price_note": "Free quote" }
+ ],
+ "prices_source": "southlondonheating.co.uk (services, book-online, homecare and gas safety pages) checked 18 Dec 2026: no prices are published, so every price is 'on request' or 'free quote'.",
+ "notes_for_ai": [
+  "Gas Safe registered (registration number 195151). F-Gas qualified engineers for air conditioning.",
+  "Areas covered: SW2, SW4, SW8, SW9, SW12, SW16, SW17; SE3, SE4, SE5, SE6, SE12, SE13, SE14, SE15, SE19, SE20, SE21, SE22, SE23, SE24, SE25, SE26, SE27; CR0, CR2, CR4, CR7, CR8; BR1, BR2, BR3, BR4, BR7.",
+  "Boiler finance through Novuna, advertised as 0% APR, terms from 1 to 10 years (subject to status).",
+  "Homecare plans: Silver (Boiler), Gold (Heating) and Platinum (Homecare). They include an annual boiler service, priority response and no call-out fees; Gold adds breakdown parts and labour and controls; Platinum adds radiators, valves, pumps and pipework. Monthly prices are not published.",
+  "Gas safety certificates: issued the same day, in set hourly slots; they can contact tenants to arrange the visit.",
+  "The website does not mention a 24/7 emergency service. For urgent problems, offer to pass the details to the team or give the phone number 0203 620 5800 (WhatsApp +44 7880 527 500).",
+  "No prices are published online. Never quote a figure; offer a free quote or a callback."
+ ],
+ "try": { "en": [ "How much is a boiler service?", "Do you cover Croydon?", "Can someone come out tomorrow morning?", "My boiler's stopped working, can I talk to someone?" ] },
+ "source_urls": [
+  "https://www.southlondonheating.co.uk/",
+  "https://southlondonheating.co.uk/book-online/",
+  "https://southlondonheating.co.uk/services/boiler-service/",
+  "https://southlondonheating.co.uk/services/gas-safety-certificates/",
+  "https://southlondonheating.co.uk/services/homecare/"
+ ]
+}

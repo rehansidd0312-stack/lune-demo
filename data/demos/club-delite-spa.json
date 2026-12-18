@@ -1,0 +1,260 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "America/Toronto",
+ "currency": "CAD",
+ "name": "Club D'Elite Spa",
+ "kind": "day spa with hydrotherapy",
+ "area": "Richmond Hill, Ontario",
+ "address": "1550 16th Ave, Building A, Suite 4, Richmond Hill, ON L4B 3K9",
+ "hours": {
+  "sun": [
+   "13:00",
+   "23:59"
+  ],
+  "mon": [
+   "13:00",
+   "23:59"
+  ],
+  "tue": [
+   "13:00",
+   "23:59"
+  ],
+  "wed": [
+   "13:00",
+   "23:59"
+  ],
+  "thu": [
+   "13:00",
+   "23:59"
+  ],
+  "fri": [
+   "13:00",
+   "23:59"
+  ],
+  "sat": [
+   "13:00",
+   "23:59"
+  ]
+ },
+ "hours_text": "Open every day, 1 pm–1 am.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Therapist 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Therapist 2",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "Therapist 3",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "treatment",
+  "nouns": "treatments",
+  "book": "Book a treatment"
+ },
+ "categories": [
+  {
+   "id": "packages",
+   "name": "Packages & Admission"
+  },
+  {
+   "id": "massage",
+   "name": "Massage"
+  },
+  {
+   "id": "rmt",
+   "name": "RMT Massage"
+  },
+  {
+   "id": "reflexology",
+   "name": "Reflexology"
+  },
+  {
+   "id": "facials",
+   "name": "Facials"
+  }
+ ],
+ "services": [
+  {
+   "id": "the-essential",
+   "category": "packages",
+   "skill": "all",
+   "name": "The Essential (4-hour water therapy: whirlpool, cold pool, sauna, steam, food & drinks)",
+   "minutes": 240,
+   "price": 78.99
+  },
+  {
+   "id": "half-day-retreat",
+   "category": "packages",
+   "skill": "all",
+   "name": "Half Day Retreat (Swedish 45 min + reflexology 45 min + hand wax)",
+   "minutes": 180,
+   "price": 255.99,
+   "est": true
+  },
+  {
+   "id": "serenity-retreat",
+   "category": "packages",
+   "skill": "all",
+   "name": "Serenity Retreat (Swedish 45 min + spa facial 45 min + hand wax)",
+   "minutes": 180,
+   "price": 323.99,
+   "est": true
+  },
+  {
+   "id": "full-day-retreat",
+   "category": "packages",
+   "skill": "all",
+   "name": "Full Day Retreat (deep tissue 45 min + facial 45 min + reflexology 45 min + hand wax)",
+   "minutes": 240,
+   "price": 385.99,
+   "est": true
+  },
+  {
+   "id": "spa-date-for-two",
+   "category": "packages",
+   "skill": "all",
+   "name": "Spa Date for Two (massage 45 min + reflexology 45 min each, price for two)",
+   "minutes": 180,
+   "price": 508.99,
+   "est": true
+  },
+  {
+   "id": "retreat-for-two",
+   "category": "packages",
+   "skill": "all",
+   "name": "Retreat for Two (Swedish 45 min + facial 45 min each, price for two)",
+   "minutes": 180,
+   "price": 644.99,
+   "est": true
+  },
+  {
+   "id": "swedish-45",
+   "category": "massage",
+   "skill": "all",
+   "name": "Swedish Massage, 45 min",
+   "minutes": 45,
+   "price": 169.99
+  },
+  {
+   "id": "swedish-90",
+   "category": "massage",
+   "skill": "all",
+   "name": "Swedish Massage, 90 min",
+   "minutes": 90,
+   "price": 248.99
+  },
+  {
+   "id": "deep-tissue-45",
+   "category": "massage",
+   "skill": "all",
+   "name": "Deep Tissue Massage, 45 min",
+   "minutes": 45,
+   "price": 169.99
+  },
+  {
+   "id": "deep-tissue-90",
+   "category": "massage",
+   "skill": "all",
+   "name": "Deep Tissue Massage, 90 min",
+   "minutes": 90,
+   "price": 248.99
+  },
+  {
+   "id": "pregnancy-45",
+   "category": "massage",
+   "skill": "all",
+   "name": "Pregnancy Massage, 45 min",
+   "minutes": 45,
+   "price": 169.99
+  },
+  {
+   "id": "pregnancy-90",
+   "category": "massage",
+   "skill": "all",
+   "name": "Pregnancy Massage, 90 min",
+   "minutes": 90,
+   "price": 248.99
+  },
+  {
+   "id": "rmt-60",
+   "category": "rmt",
+   "skill": "all",
+   "name": "RMT Massage, 60 min (tax included)",
+   "minutes": 60,
+   "price": 278.99
+  },
+  {
+   "id": "rmt-90",
+   "category": "rmt",
+   "skill": "all",
+   "name": "RMT Massage, 90 min (tax included)",
+   "minutes": 90,
+   "price": 368.99
+  },
+  {
+   "id": "reflexology-45",
+   "category": "reflexology",
+   "skill": "all",
+   "name": "Reflexology, 45 min",
+   "minutes": 45,
+   "price": 148.99
+  },
+  {
+   "id": "reflexology-90",
+   "category": "reflexology",
+   "skill": "all",
+   "name": "Reflexology, 90 min",
+   "minutes": 90,
+   "price": 220.99
+  },
+  {
+   "id": "signature-facial",
+   "category": "facials",
+   "skill": "all",
+   "name": "Signature Facial, 45 min",
+   "minutes": 45,
+   "price": 211.99
+  }
+ ],
+ "prices_source": "clubdelite.com (massage, RMT, reflexology, facial and packages pages), checked 18 Dec 2026",
+ "notes_for_ai": [
+  "Every massage, reflexology and facial includes the admission fee (listed as $78): hot whirlpool, cold pool (10°C), sauna, steam room, plus unlimited food and non-alcoholic drinks.",
+  "Swimwear is required for the whirlpool, cold pool, sauna and steam room. Robes, towels and lockers are provided.",
+  "Real reservations are by phone only: (905) 780-8813 or (905) 770-3188. In this demo the booking card stands in for that, and bookings run until midnight.",
+  "RMT massage is eligible for insurance claims. A $100 deposit secures each RMT appointment; cancel or reschedule at least 24 hours ahead or the deposit is forfeited.",
+  "Add-ons: cupping 25 min $56, reflexology add-on 30 min $56 or 45 min $74, hand wax $20; facial add-ons: serum $8, eye treatment $10, eye mask $15, neck treatment $15, crystal hydrating face mask $25.",
+  "Package and admission lengths beyond The Essential's 4-hour slot are not published; demo slot lengths for retreats are estimates.",
+  "Prices and selections are subject to change without notice."
+ ],
+ "try": {
+  "en": [
+   "How much is a 90-minute deep tissue massage?",
+   "Can I claim the RMT massage on my insurance?",
+   "What's included in the Spa Date for Two?",
+   "Do I need to bring a swimsuit?"
+  ]
+ },
+ "source_urls": [
+  "https://clubdelite.com/",
+  "https://clubdelite.com/massage",
+  "https://clubdelite.com/rmt-massage",
+  "https://clubdelite.com/reflexology",
+  "https://clubdelite.com/facial",
+  "https://clubdelite.com/packages"
+ ]
+}

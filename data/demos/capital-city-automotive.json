@@ -1,0 +1,195 @@
+{
+ "real_business": true,
+ "lang": "en",
+ "timezone": "America/Chicago",
+ "currency": "USD",
+ "name": "Capital City Automotive",
+ "kind": "auto repair shop",
+ "area": "South Congress, Austin",
+ "address": "1802 S Congress Ave, Austin, TX 78704 (between Mary St and Annie St)",
+ "hours": {
+  "sun": null,
+  "mon": [
+   "08:00",
+   "17:00"
+  ],
+  "tue": [
+   "08:00",
+   "17:00"
+  ],
+  "wed": [
+   "08:00",
+   "17:00"
+  ],
+  "thu": [
+   "08:00",
+   "17:00"
+  ],
+  "fri": [
+   "08:00",
+   "17:00"
+  ],
+  "sat": null
+ },
+ "hours_text": "Monday to Friday, 8 am to 5 pm. Closed Saturday and Sunday. 24-hour vehicle drop-off.",
+ "staff": [
+  {
+   "id": "t1",
+   "name": "Technician 1",
+   "skills": [
+    "all"
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Technician 2",
+   "skills": [
+    "all"
+   ]
+  }
+ ],
+ "copy": {
+  "noun": "appointment",
+  "nouns": "appointments",
+  "book": "Book an appointment"
+ },
+ "categories": [
+  {
+   "id": "maintenance",
+   "name": "Maintenance & inspections"
+  },
+  {
+   "id": "repair",
+   "name": "Repairs"
+  },
+  {
+   "id": "major",
+   "name": "Engine & transmission"
+  }
+ ],
+ "services": [
+  {
+   "id": "scheduled-service",
+   "category": "maintenance",
+   "skill": "all",
+   "name": "Scheduled dealer service intervals",
+   "minutes": 90,
+   "price": null,
+   "price_note": "Quote on request",
+   "est": true
+  },
+  {
+   "id": "maintenance",
+   "category": "maintenance",
+   "skill": "all",
+   "name": "Regular vehicle maintenance",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Quote on request",
+   "est": true
+  },
+  {
+   "id": "state-inspection",
+   "category": "maintenance",
+   "skill": "all",
+   "name": "Texas state vehicle inspection",
+   "minutes": 30,
+   "price": null,
+   "price_note": "Ask the shop",
+   "est": true
+  },
+  {
+   "id": "diagnostics",
+   "category": "repair",
+   "skill": "all",
+   "name": "Computer-aided engine diagnostics",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Ask the shop",
+   "est": true
+  },
+  {
+   "id": "brakes-suspension",
+   "category": "repair",
+   "skill": "all",
+   "name": "Brakes and suspension",
+   "minutes": 120,
+   "price": null,
+   "price_note": "Quote after diagnosis",
+   "est": true
+  },
+  {
+   "id": "ac-repair",
+   "category": "repair",
+   "skill": "all",
+   "name": "A/C repair",
+   "minutes": 120,
+   "price": null,
+   "price_note": "Quote after diagnosis",
+   "est": true
+  },
+  {
+   "id": "tires-wheels",
+   "category": "repair",
+   "skill": "all",
+   "name": "Tire and wheel repair",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Quote on request",
+   "est": true
+  },
+  {
+   "id": "alignment",
+   "category": "repair",
+   "skill": "all",
+   "name": "Laser wheel alignment",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Quote on request",
+   "est": true
+  },
+  {
+   "id": "engine-overhaul",
+   "category": "major",
+   "skill": "all",
+   "name": "Engine overhaul or rebuild",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Drop-off; quote after diagnosis",
+   "est": true
+  },
+  {
+   "id": "transmission",
+   "category": "major",
+   "skill": "all",
+   "name": "Transmission rebuild or replacement",
+   "minutes": 60,
+   "price": null,
+   "price_note": "Drop-off; quote after diagnosis",
+   "est": true
+  }
+ ],
+ "prices_source": "No prices are published. Services from capitalcityautoaustin.com services page, checked 18 Dec 2026.",
+ "notes_for_ai": [
+  "Prices are not published; repairs are quoted after diagnosis. Offer to book a drop-off or pass the question to the shop.",
+  "24-hour vehicle drop-off is available.",
+  "Free loaner cars, by appointment only.",
+  "Part options: original equipment (dealer), aftermarket or used parts.",
+  "Alignments are done with laser technology. They say no job is too big, from basic dealer-scheduled maintenance to major engine overhauls.",
+  "Hours: Monday to Friday 8 am to 5 pm, closed weekends.",
+  "Phone: (512) 447-2886. Email: capitalcity1802@gmail.com."
+ ],
+ "try": {
+  "en": [
+   "My A/C is blowing warm air, can I bring it in tomorrow?",
+   "Do you do state inspections?",
+   "Can I get a loaner while my car's in the shop?",
+   "Can I drop my car off after hours?"
+  ]
+ },
+ "source_urls": [
+  "http://www.capitalcityautoaustin.com/",
+  "http://www.capitalcityautoaustin.com/services/",
+  "http://www.capitalcityautoaustin.com/our-business/"
+ ]
+}
