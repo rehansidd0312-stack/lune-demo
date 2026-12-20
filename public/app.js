@@ -102,8 +102,8 @@ const NIGHT = [
     q: "Do you do keratin?", a: "Keratin isn't on our menu. I've passed your question to the team, and they'll reply here in the morning.",
     qa: "هل عندكم كيراتين؟", aa: "الكيراتين ليس ضمن خدماتنا. أرسلت سؤالك للفريق وسيردون هنا صباحاً." },
   { t: "1:47 am", ta: "١:٤٧ ص", kind: "booked", tag: "Booked · 200 QAR", tagA: "تم الحجز · ٢٠٠ ريال",
-    q: "Brow lamination on Thursday after work?", a: "Booked: brow lamination, Thursday 6:15 pm with Sara, 200 QAR. You'll get a WhatsApp reminder the day before.",
-    qa: "لامينيشن حواجب يوم الخميس بعد الدوام؟", aa: "تم الحجز: لامينيشن الحواجب، الخميس ٦:١٥ مساءً مع سارة، ٢٠٠ ريال. سيصلك تذكير على واتساب قبلها بيوم." },
+    q: "Brow lamination on Thursday after work?", a: "Booked: brow lamination, Thursday 6:15 pm with Sara, 200 QAR.",
+    qa: "لامينيشن حواجب يوم الخميس بعد الدوام؟", aa: "تم الحجز: لامينيشن الحواجب، الخميس ٦:١٥ مساءً مع سارة، ٢٠٠ ريال." },
   { t: "3:10 am", ta: "٣:١٠ ص", kind: "booked", tag: "Moved, no call needed", tagA: "تم تغيير الموعد بلا اتصال",
     q: "Can I move my 11 am facial tomorrow to the afternoon?", a: "Done: your hydrating facial is now tomorrow at 3 pm with Lina. Same price, 300 QAR.",
     qa: "ممكن أغيّر موعد تنظيف البشرة بكرة من ١١ الصبح للعصر؟", aa: "تم: موعد تنظيف البشرة المرطب أصبح بكرة الساعة ٣ عصراً مع لينا. بنفس السعر، ٣٠٠ ريال." },
@@ -621,8 +621,8 @@ function bookingCard(serviceId, ar) {
     bookedCard(j.booking, ar);
     const when = `${d.top} ${d.sub}${ar ? "،" : ","} ${fmt(state.slot.time)}`;
     const text = ar
-      ? `تم الحجز يا ${name}: ${sv.name_ar}، ${when} مع ${staffName(state.slot)}. سيصلك تذكير على واتساب قبل الموعد.`
-      : `You're booked, ${name}: ${sv.name}, ${when} with ${state.slot.staff_name}. You'll get a WhatsApp reminder before your visit.`;
+      ? `تم الحجز يا ${name}: ${sv.name_ar}، ${when} مع ${staffName(state.slot)}.`
+      : `You're booked, ${name}: ${sv.name}, ${when} with ${state.slot.staff_name}.`;
     bubble("ai", text);
     history.push({ role: "user", content: `[Booked with the booking card: ${sv.name}, ${d.date} ${state.slot.time}, ${state.slot.staff_name}, name ${name}]` }, { role: "assistant", content: text });
   });

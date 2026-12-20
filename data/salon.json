@@ -47,8 +47,7 @@
   "policies": [
     "Walk-ins are welcome when a chair is free. Booking holds your time.",
     "Please cancel or move a booking at least 4 hours before.",
-    "A free 15-minute colour consultation is available before any colour service.",
-    "A WhatsApp reminder is sent the day before each booking."
+    "A free 15-minute colour consultation is available before any colour service."
   ],
   "faq": [
     {
@@ -60,14 +59,14 @@
     {
       "q": "Can I book at night?",
       "q_ar": "هل يمكنني الحجز ليلاً؟",
-      "a": "Yes. The desk books straight into the salon's calendar at any hour and sends a reminder the day before.",
-      "a_ar": "نعم. يحجز الاستقبال مباشرة في تقويم الصالون في أي ساعة ويرسل تذكيراً قبل الموعد بيوم."
+      "a": "Yes. The desk books straight into the salon's calendar at any hour.",
+      "a_ar": "نعم. يحجز الاستقبال مباشرة في تقويم الصالون في أي ساعة."
     },
     {
       "q": "How do I cancel or move a booking?",
       "q_ar": "كيف ألغي أو أغيّر موعدي؟",
-      "a": "Reply to your reminder or ask the chat. Please tell us at least 4 hours before.",
-      "a_ar": "ردّي على رسالة التذكير أو اسألي في المحادثة. نرجو إبلاغنا قبل الموعد بأربع ساعات على الأقل."
+      "a": "Ask here in the chat. Please tell us at least 4 hours before.",
+      "a_ar": "اسألي هنا في المحادثة. نرجو إبلاغنا قبل الموعد بأربع ساعات على الأقل."
     },
     {
       "q": "Do you speak Arabic?",
