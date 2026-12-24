@@ -1,0 +1,298 @@
+{
+  "real_business": true,
+  "lang": "en",
+  "timezone": "Asia/Dubai",
+  "currency": "AED",
+  "name": "Queen Code Beauty",
+  "kind": "ladies-only beauty salon and spa",
+  "area": "Dubai Silicon Oasis",
+  "address": "Shop 1, Semmer Villa Community Centre, Dubai Silicon Oasis, Dubai",
+  "hours": {
+    "sun": [
+      "10:00",
+      "21:30"
+    ],
+    "mon": [
+      "10:00",
+      "21:30"
+    ],
+    "tue": [
+      "10:00",
+      "21:30"
+    ],
+    "wed": [
+      "10:00",
+      "21:30"
+    ],
+    "thu": [
+      "10:00",
+      "21:30"
+    ],
+    "fri": [
+      "10:00",
+      "21:30"
+    ],
+    "sat": [
+      "10:00",
+      "21:30"
+    ]
+  },
+  "hours_text": "Daily 10 am–9:30 pm (Silicon Oasis).",
+  "staff": [
+    {
+      "id": "t1",
+      "name": "Therapist 1",
+      "skills": [
+        "all"
+      ]
+    },
+    {
+      "id": "t2",
+      "name": "Therapist 2",
+      "skills": [
+        "all"
+      ]
+    },
+    {
+      "id": "t3",
+      "name": "Therapist 3",
+      "skills": [
+        "all"
+      ]
+    }
+  ],
+  "copy": {
+    "noun": "treatment",
+    "nouns": "treatments",
+    "book": "Book a treatment"
+  },
+  "categories": [
+    {
+      "id": "bath",
+      "name": "Moroccan bath & massage"
+    },
+    {
+      "id": "face",
+      "name": "Facials, lashes & brows"
+    },
+    {
+      "id": "nails",
+      "name": "Nails"
+    },
+    {
+      "id": "hair",
+      "name": "Hair"
+    }
+  ],
+  "services": [
+    {
+      "id": "moroccan-classic",
+      "category": "bath",
+      "skill": "all",
+      "name": "Classic Moroccan bath + quick dry",
+      "minutes": 45,
+      "price": 129,
+      "from": false
+    },
+    {
+      "id": "moroccan-classic-blowdry",
+      "category": "bath",
+      "skill": "all",
+      "name": "Classic Moroccan bath + blow-dry",
+      "minutes": 45,
+      "price": 199,
+      "from": false
+    },
+    {
+      "id": "moroccan-royal",
+      "category": "bath",
+      "skill": "all",
+      "name": "Royal Moroccan bath",
+      "minutes": 90,
+      "price": 199,
+      "from": false
+    },
+    {
+      "id": "moroccan-queens",
+      "category": "bath",
+      "skill": "all",
+      "name": "Queen's Royal Moroccan bath",
+      "minutes": 120,
+      "price": 399,
+      "from": false
+    },
+    {
+      "id": "massage-full",
+      "category": "bath",
+      "skill": "all",
+      "name": "Full body massage",
+      "minutes": 30,
+      "price": 129,
+      "from": false
+    },
+    {
+      "id": "massage-lymphatic",
+      "category": "bath",
+      "skill": "all",
+      "name": "Lymphatic massage",
+      "minutes": 60,
+      "price": 260,
+      "from": false
+    },
+    {
+      "id": "hydrafacial",
+      "category": "face",
+      "skill": "all",
+      "name": "HydraFacial",
+      "minutes": 60,
+      "price": 129,
+      "from": false
+    },
+    {
+      "id": "casmara",
+      "category": "face",
+      "skill": "all",
+      "name": "Casmara facial",
+      "minutes": 60,
+      "price": 249,
+      "from": false
+    },
+    {
+      "id": "lash-classic",
+      "category": "face",
+      "skill": "all",
+      "name": "Classic eyelash extensions",
+      "minutes": 60,
+      "price": 129,
+      "from": true
+    },
+    {
+      "id": "lash-lift",
+      "category": "face",
+      "skill": "all",
+      "name": "Eyelash lifting",
+      "minutes": 60,
+      "price": 199,
+      "from": false
+    },
+    {
+      "id": "brow-lift",
+      "category": "face",
+      "skill": "all",
+      "name": "Eyebrow lifting",
+      "minutes": 45,
+      "price": 199,
+      "from": false
+    },
+    {
+      "id": "gel-mani-pedi",
+      "category": "nails",
+      "skill": "all",
+      "name": "Gel manicure or pedicure (each)",
+      "minutes": 45,
+      "price": 129,
+      "from": false
+    },
+    {
+      "id": "mani-pedi-colour",
+      "category": "nails",
+      "skill": "all",
+      "name": "Classic manicure + pedicure with colour",
+      "minutes": 90,
+      "price": 149,
+      "from": false
+    },
+    {
+      "id": "nail-extensions",
+      "category": "nails",
+      "skill": "all",
+      "name": "Nail extensions",
+      "minutes": 120,
+      "price": 220,
+      "from": true
+    },
+    {
+      "id": "blowdry",
+      "category": "hair",
+      "skill": "all",
+      "name": "Blow-dry",
+      "minutes": 45,
+      "price": 129,
+      "from": false
+    },
+    {
+      "id": "haircut",
+      "category": "hair",
+      "skill": "all",
+      "name": "Haircut",
+      "minutes": 45,
+      "price": 129,
+      "from": false
+    },
+    {
+      "id": "root-colour",
+      "category": "hair",
+      "skill": "all",
+      "name": "Root colour",
+      "minutes": 60,
+      "price": 149,
+      "from": true
+    },
+    {
+      "id": "full-colour",
+      "category": "hair",
+      "skill": "all",
+      "name": "Full hair colour",
+      "minutes": 90,
+      "price": 249,
+      "from": true
+    },
+    {
+      "id": "balayage",
+      "category": "hair",
+      "skill": "all",
+      "name": "Balayage / highlights",
+      "minutes": 180,
+      "price": 399,
+      "from": true
+    },
+    {
+      "id": "keratin",
+      "category": "hair",
+      "skill": "all",
+      "name": "Protein / keratin / smoothing",
+      "minutes": 180,
+      "price": 499,
+      "from": true
+    }
+  ],
+  "prices_source": "queencodesalon.online service pages, checked 24 Dec 2026",
+  "notes_for_ai": [
+    "Listed prices are in AED and do NOT include VAT. If asked whether VAT is included, answer: no, it is added on top.",
+    "Ladies only, with female therapists.",
+    "Second branch: Shop 205, 2nd floor, Mirdif 35 Mall, daily 10 am-9 pm, same menu and prices. This demo only books Silicon Oasis. For a Mirdif booking, do not hand over: give the Mirdif branch's WhatsApp, +971 52 723 6245.",
+    "Offer: any 4 services from the salon's list for AED 399, VAT not included. The list of included services is not known here, so say so and offer to pass it to the team.",
+    "Moroccan bath package: pay for 5 sessions, get the 6th free.",
+    "Moroccan bath add-ons: coffee scrub +50, body whitening mask +50, loofah +35 AED.",
+    "Moroccan bath: everything needed is provided at the salon.",
+    "Gel manicure lasts two to three weeks.",
+    "Classic Moroccan bath: Moroccan soap, steam, full-body loofah scrub, bath and quick dry. Royal: all Classic steps plus 2 body masks. Queen's Royal: all Classic steps plus 4 body masks, herb infusion and a blow-dry."
+  ],
+  "try": {
+    "en": [
+      "How much is the Royal Moroccan bath?",
+      "Can I come tomorrow at 8 pm for gel nails?",
+      "What's the difference between Royal and Queen's Royal?",
+      "Are you ladies only?"
+    ]
+  },
+  "source_urls": [
+    "https://queencodesalon.online/",
+    "https://queencodesalondxb.netlify.app/services/moroccan-bath/",
+    "https://queencodesalondxb.netlify.app/services/massage-spa/",
+    "https://queencodesalondxb.netlify.app/services/facials/",
+    "https://queencodesalondxb.netlify.app/services/eyelash-extensions/",
+    "https://queencodesalondxb.netlify.app/services/nail-salon/",
+    "https://queencodesalondxb.netlify.app/services/hair-salon/"
+  ]
+}
